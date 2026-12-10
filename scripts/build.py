@@ -532,6 +532,81 @@ def build_publications(site, data, updated):
                 t("pubs_desc").format(name=shown_name), "publications.html")
 
 
+# 旧サイト（Google Sites）のアドレス。訪問者を新しいページへ送る。
+# 値が None のものは site.json の cv_url を使う。
+REDIRECTS = {"home": "./", "contact": "./", "cv": None}
+
+
+def redirect_page(target, canonical):
+    return f"""<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>Redirecting</title>
+<link rel="canonical" href="{esc(canonical)}">
+<meta http-equiv="refresh" content="0; url={esc(target)}">
+<meta name="robots" content="noindex">
+</head>
+<body>
+<p><a href="{esc(target)}">{esc(canonical)}</a></p>
+</body>
+</html>
+"""
+
+
+def not_found_page(site):
+    name = f'{site["name_ja"]}（{site["name_en"]}）'
+    return f"""<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | {esc(name)}</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="{esc(FONTS)}">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<div class="shell">
+<main>
+<header>
+<h1>Not Found</h1>
+<div class="rule"></div>
+<p class="intro">お探しのページは見つかりませんでした。<br><span lang="en">The page you are looking for could not be found.</span></p>
+<div class="buttons">
+<a class="btn solid" href="/">トップページ</a>
+<a class="btn" href="/publications.html">業績一覧</a>
+<a class="btn" href="/en/" lang="en" hreflang="en">English</a>
+</div>
+</header>
+</main>
+</div>
+</body>
+</html>
+"""
+
+
+def write_extras(site):
+    """旧アドレスからの転送、404 のページ、サイトマップを書き出す。"""
+    base = site["site_url"].rstrip("/")
+    for name, target in REDIRECTS.items():
+        if target is None:
+            target = site["cv_url"] if safe_url(site.get("cv_url")) else "./"
+        canonical = target if target.startswith("http") else f"{base}/"
+        (OUT / f"{name}.html").write_text(redirect_page(target, canonical), encoding="utf-8")
+    (OUT / "404.html").write_text(not_found_page(site), encoding="utf-8")
+    pages = ["/", "/publications.html", "/en/", "/en/publications.html"]
+    urls = "".join(f"<url><loc>{esc(base + path)}</loc></url>\n" for path in pages)
+    (OUT / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        f"{urls}</urlset>\n", encoding="utf-8")
+    (OUT / "robots.txt").write_text(
+        f"User-agent: *\nAllow: /\n\nSitemap: {base}/sitemap.xml\n", encoding="utf-8")
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--offline", action="store_true",
@@ -558,6 +633,7 @@ def main():
         (folder / "index.html").write_text(build_index(site, data), encoding="utf-8")
         (folder / "publications.html").write_text(
             build_publications(site, data, updated), encoding="utf-8")
+    write_extras(site)
     cname = ROOT / "CNAME"
     if cname.exists():
         shutil.copy2(cname, OUT / "CNAME")
