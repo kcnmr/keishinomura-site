@@ -1,0 +1,206 @@
+{
+    "@context": "https://api.researchmap.jp/researcher.jsonld",
+    "@id": "https://api.researchmap.jp/knomura/research_projects?format=json&limit=100&start=1",
+    "@type": "research_projects",
+    "@reverse": "https://api.researchmap.jp/knomura",
+    "total_items": 2,
+    "items": [
+        {
+            "@id": "https://api.researchmap.jp/knomura/research_projects/49976266",
+            "@type": "research_projects",
+            "@reverse": "https://api.researchmap.jp/knomura/research_projects",
+            "rm:id": "49976266",
+            "rm:user_id": "B000354853",
+            "identifiers_id_modified": "2026-12-10 09:16:35",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2025-04-25T04:52:02Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2025-04-25T04:52:02Z",
+            "research_project_title": {
+                "ja": "回答バイアスに頑健な比較型尺度による心理測定：その基盤構築と応用への展開",
+                "en": "Psychological Measurement with Response Bias-Robust Comparative Scales: Foundation Building and Development of Applications"
+            },
+            "investigators": {
+                "ja": [
+                    {
+                        "name": "岡田謙介"
+                    },
+                    {
+                        "name": "松田いづみ"
+                    },
+                    {
+                        "name": "川本哲也"
+                    },
+                    {
+                        "name": "分寺杏介"
+                    },
+                    {
+                        "name": "野村圭史"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Kensuke Okada"
+                    },
+                    {
+                        "name": "Izumi Matsuda"
+                    },
+                    {
+                        "name": "Tetsuya Kawamoto"
+                    },
+                    {
+                        "name": "Kyosuke Bunji"
+                    },
+                    {
+                        "name": "Keishi Nomura"
+                    }
+                ]
+            },
+            "offer_organization": {
+                "ja": "日本学術振興会",
+                "en": "Japan Society for the Promotion of Science"
+            },
+            "system_name": {
+                "ja": "科学研究費助成事業",
+                "en": "KAKENHI"
+            },
+            "category": {
+                "ja": "基盤研究(A)",
+                "en": "Grants-in-Aid for Scientific Research (A)"
+            },
+            "institution_name": {
+                "ja": "東京大学",
+                "en": "The University of Tokyo"
+            },
+            "from_date": "2025-04",
+            "to_date": "2029-03",
+            "research_project_owner_role": "coinvestigator",
+            "overall_grant_amount": {
+                "total_cost": "46150000",
+                "direct_cost": "35500000",
+                "indirect_cost": "10650000"
+            },
+            "identifiers": {
+                "grant_number": [
+                    "25H00577"
+                ],
+                "national_grant_number": [
+                    "JP25H00577"
+                ]
+            },
+            "see_also": [
+                {
+                    "@id": "https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-25H00577",
+                    "label": "kaken"
+                }
+            ]
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/research_projects/30030970",
+            "@type": "research_projects",
+            "@reverse": "https://api.researchmap.jp/knomura/research_projects",
+            "rm:id": "30030970",
+            "rm:user_id": "B000354853",
+            "identifiers_id_modified": "2026-11-30 08:42:44",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2020-09-10T14:24:20Z",
+            "rm:modifier_id": "ai:identify_based_internal_feeds",
+            "rm:modifier_type": "ai",
+            "rm:modified": "2024-02-01T07:27:57Z",
+            "research_project_title": {
+                "ja": "判断行動における個人差・集団差の理解のための認知モデルの開発",
+                "en": "Development of Cognitive Models for Understanding Individual and Group Differences in Judgment"
+            },
+            "investigators": {
+                "ja": [
+                    {
+                        "name": "野村圭史"
+                    }
+                ]
+            },
+            "offer_organization": {
+                "ja": "日本学術振興会",
+                "en": "Japan Society for the Promotion of Science"
+            },
+            "system_name": {
+                "ja": "科学研究費助成事業 特別研究員奨励費",
+                "en": "Grants-in-Aid for Scientific Research Grant-in-Aid for JSPS Fellows"
+            },
+            "category": {
+                "ja": "特別研究員奨励費",
+                "en": "Grant-in-Aid for JSPS Fellows"
+            },
+            "institution_name": {
+                "ja": "東京大学",
+                "en": "The University of Tokyo"
+            },
+            "from_date": "2020-04",
+            "to_date": "2023-03",
+            "overall_grant_amount": {
+                "total_cost": "3100000",
+                "direct_cost": "3100000",
+                "indirect_cost": "0"
+            },
+            "description": {
+                "ja": "心理測定・個人差研究の分野で発展してきた測定モデルである項目反応モデル（Item Response Model, IRM）において項目と個人を入れ替えた状況を扱う転置型項目反応モデル（transposed Item Response Model，tIRM）について，概念的な整理を行い実データへの試験的な適用を開始した昨年度に引き続き，tIRMの新たなインスタンスを提案するとともに，tIRMをマルコフ連鎖モンテカルロ（Markov chain Monte Carko, MCMC）法を用いてベイズ推定するうえでしばしば厄介となる，尤度における不定性という問題に対処するための技術の開発を中心に研究をさらに展開したことが本年度の主な実績である。\nまず，モデルの開発について言えば，項目と個人の両方の識別力を考慮した双対サーストン項目反応モデル（Dual Thurstonian IRM，DTIRM）に対応する転置型双対サーストン項目反応モデル（transposed DTIRM，tDTIRM）を提案し，感情心理学研究用の画像データベースに適用することで，反応プロセスの個人差を考慮したうえで刺激画像に項目反応理論ベースの基準評定値を付与できる可能性を示した。\n次に，モデル推定上の基盤技術については，典型的なIRMの応用とは異なりtIRMの適用状況では識別力パラメータの台を制約しない方が自然であることが多いことを踏まえ，そのような非制約IRMをMCMC法によってベイズ推定する際に厄介となる，尤度における鏡映に関する不定性の問題に対処するためのアルゴリズムについての研究を展開した。予備的な検討の結果，MCMC法の出力の事後処理に基づくリラベリングアルゴリズムを適用できる可能性があることがわかった。"
+            },
+            "identifiers": {
+                "grant_number": [
+                    "20J23319"
+                ],
+                "national_grant_number": [
+                    "JP20J23319"
+                ],
+                "rm:published_paper_id": [
+                    "55571805"
+                ],
+                "rm:misc_id": [
+                    "43215793"
+                ],
+                "rm:presentation_id": [
+                    "39213661",
+                    "39213659",
+                    "36538438",
+                    "33533941"
+                ]
+            },
+            "see_also": [
+                {
+                    "label": "kaken",
+                    "@id": "https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-20J23319"
+                },
+                {
+                    "label": "rm:published_papers",
+                    "@id": "https://api.researchmap.jp/knomura/published_papers/55571805"
+                },
+                {
+                    "label": "rm:misc",
+                    "@id": "https://api.researchmap.jp/knomura/misc/43215793"
+                },
+                {
+                    "label": "rm:presentations",
+                    "@id": "https://api.researchmap.jp/knomura/presentations/39213661"
+                },
+                {
+                    "label": "rm:presentations",
+                    "@id": "https://api.researchmap.jp/knomura/presentations/39213659"
+                },
+                {
+                    "label": "rm:presentations",
+                    "@id": "https://api.researchmap.jp/knomura/presentations/36538438"
+                },
+                {
+                    "label": "rm:presentations",
+                    "@id": "https://api.researchmap.jp/knomura/presentations/33533941"
+                }
+            ]
+        }
+    ]
+}

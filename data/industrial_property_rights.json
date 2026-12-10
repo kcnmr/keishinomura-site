@@ -1,0 +1,214 @@
+{
+    "@context": "https://api.researchmap.jp/researcher.jsonld",
+    "@id": "https://api.researchmap.jp/knomura/industrial_property_rights?format=json&limit=100&start=1",
+    "@type": "industrial_property_rights",
+    "@reverse": "https://api.researchmap.jp/knomura",
+    "total_items": 3,
+    "items": [
+        {
+            "@id": "https://api.researchmap.jp/knomura/industrial_property_rights/54811125",
+            "@type": "industrial_property_rights",
+            "@reverse": "https://api.researchmap.jp/knomura/industrial_property_rights",
+            "rm:id": "54811125",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2026-09-02T01:38:59Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2026-09-02T01:45:33Z",
+            "industrial_property_right_type": "patent_right",
+            "industrial_property_right_title": {
+                "ja": "情報処理システム、情報処理方法及びプログラム",
+                "en": "INFORMATION PROCESSING SYSTEM, INFORMATION PROCESSING METHOD, AND PROGRAM"
+            },
+            "inventors": {
+                "ja": [
+                    {
+                        "name": "岡田謙介"
+                    },
+                    {
+                        "name": "野村圭史"
+                    },
+                    {
+                        "name": "丹亮人"
+                    },
+                    {
+                        "name": "土田高太朗"
+                    },
+                    {
+                        "name": "分寺杏介"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Kensuke Okada"
+                    },
+                    {
+                        "name": "Keishi Nomura"
+                    },
+                    {
+                        "name": "Yoshito Tan"
+                    },
+                    {
+                        "name": "Kotaro Tsuchida"
+                    },
+                    {
+                        "name": "Kyosuke Bunji"
+                    }
+                ]
+            },
+            "application_number": "特願2024-140099",
+            "application_date": "2024-08-21",
+            "applicants": [
+                {
+                    "applicant": {
+                        "ja": "国立大学法人東京大学",
+                        "en": "The University of Tokyo"
+                    },
+                    "rm:institution_code": "0172000000"
+                },
+                {
+                    "applicant": {
+                        "ja": "国立大学法人神戸大学",
+                        "en": "Kobe University"
+                    },
+                    "rm:institution_code": "0304000000"
+                }
+            ],
+            "patent_announcement_number": "特開2026-37104",
+            "patent_announcement_date": "2026-03-06",
+            "applicant_country": [
+                "domestic"
+            ],
+            "see_also": [
+                {
+                    "@id": "https://www.j-platpat.inpit.go.jp/gazette_work2/domestic/A/508037000/508037100/508037100/508037104/B3134861CFCAF8D218CD9D00CAF710E1057CA00CD495C9FA010D93027EBA9BB8/JPA%202026037104-000000.pdf",
+                    "label": "url"
+                }
+            ]
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/industrial_property_rights/43217532",
+            "@type": "industrial_property_rights",
+            "@reverse": "https://api.researchmap.jp/knomura/industrial_property_rights",
+            "rm:id": "43217532",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2023-08-27T09:16:52Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2025-03-31T03:44:12Z",
+            "industrial_property_right_type": "patent_right",
+            "industrial_property_right_title": {
+                "en": "RESPONSE STYLE COMPONENT REMOVAL DEVICE, RESPONSE STYLE COMPONENT REMOVAL METHOD, AND PROGRAM"
+            },
+            "inventors": {
+                "en": [
+                    {
+                        "name": "Shiro Kumano"
+                    },
+                    {
+                        "name": "Keishi Nomura"
+                    }
+                ]
+            },
+            "application_number": "17/633,193",
+            "application_date": "2020-07-27",
+            "applicants": [
+                {
+                    "applicant": {
+                        "en": "NIPPON TELEGRAPH AND TELEPHONE CORPORATION"
+                    },
+                    "rm:institution_code": "P115000000"
+                }
+            ],
+            "patent_announcement_number": "US 2022/0335455 A1",
+            "patent_announcement_date": "2022-10-20",
+            "patent_publication_number": "WO2021/024824",
+            "patent_publication_date": "2021-02-11",
+            "patent_number": "US 12,211,058 B2",
+            "registration_date": "2025-01-28",
+            "issue_date": "2025-01-28",
+            "right_holder": {
+                "en": "NIPPON TELEGRAPH AND TELEPHONE CORPORATION"
+            },
+            "applicant_country": [
+                "pct"
+            ],
+            "acquisition_country": [
+                "foreign"
+            ],
+            "see_also": [
+                {
+                    "@id": "https://patentimages.storage.googleapis.com/cf/fb/85/0ce89472ff99f8/US12211058.pdf",
+                    "label": "url"
+                }
+            ]
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/industrial_property_rights/49606502",
+            "@type": "industrial_property_rights",
+            "@reverse": "https://api.researchmap.jp/knomura/industrial_property_rights",
+            "rm:id": "49606502",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2025-03-31T01:43:34Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2025-03-31T02:55:08Z",
+            "industrial_property_right_type": "patent_right",
+            "industrial_property_right_title": {
+                "ja": "回答スタイル成分除去装置、回答スタイル成分除去方法、プログラム"
+            },
+            "inventors": {
+                "ja": [
+                    {
+                        "name": "熊野史朗"
+                    },
+                    {
+                        "name": "野村圭史"
+                    }
+                ]
+            },
+            "application_number": "特願2019-146057",
+            "application_date": "2019-08-08",
+            "applicants": [
+                {
+                    "applicant": {
+                        "ja": "日本電信電話株式会社"
+                    },
+                    "rm:institution_code": "P115000000"
+                }
+            ],
+            "patent_announcement_number": "特開2021-026647",
+            "patent_announcement_date": "2021-02-22",
+            "patent_number": "特許第7238679号",
+            "registration_date": "2023-03-06",
+            "issue_date": "2023-03-14",
+            "right_holder": {
+                "ja": "日本電信電話株式会社"
+            },
+            "applicant_country": [
+                "domestic"
+            ],
+            "acquisition_country": [
+                "domestic"
+            ],
+            "see_also": [
+                {
+                    "@id": "https://www.j-platpat.inpit.go.jp/gazette_work3/domestic/B/007238000/007238600/007238670/007238679/793752696D379C0A8E48EEC4F48200F7DC941C17DDD29E0CCF0323985904B6AA/JPB%20007238679-000000.pdf",
+                    "label": "url"
+                }
+            ]
+        }
+    ]
+}

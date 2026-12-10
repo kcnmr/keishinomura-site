@@ -1,0 +1,297 @@
+{
+    "@context": "https://api.researchmap.jp/researcher.jsonld",
+    "@id": "https://api.researchmap.jp/knomura/misc?format=json&limit=100&start=1",
+    "@type": "misc",
+    "@reverse": "https://api.researchmap.jp/knomura",
+    "total_items": 4,
+    "items": [
+        {
+            "@id": "https://api.researchmap.jp/knomura/misc/51076630",
+            "@type": "misc",
+            "@reverse": "https://api.researchmap.jp/knomura/misc",
+            "rm:id": "51076630",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2025-09-07T00:35:47Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2025-09-07T00:37:22Z",
+            "paper_title": {
+                "ja": "単語埋め込みを用いた潜在意味スケーリングによる情動語の感情価－覚醒度平面上での可視化",
+                "en": "Visualizing emotional words on valence–arousal plane via latent semantic scaling based on word embeddings"
+            },
+            "authors": {
+                "ja": [
+                    {
+                        "name": "小林美月"
+                    },
+                    {
+                        "name": "野村圭史"
+                    },
+                    {
+                        "name": "小杉考司"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Mizuki Kobayashi"
+                    },
+                    {
+                        "name": "Keishi Nomura"
+                    },
+                    {
+                        "name": "Koji Kosugi"
+                    }
+                ]
+            },
+            "publisher": {
+                "ja": "日本行動計量学会",
+                "en": "The Behaviormetric Society of Japan"
+            },
+            "publication_date": "2025",
+            "publication_name": {
+                "ja": "日本行動計量学会大会抄録集",
+                "en": "Proceedings of the Annual Meeting of the Behaviormetric Society of Japan"
+            },
+            "number": "53",
+            "languages": [
+                "jpn"
+            ],
+            "referee": false,
+            "invited": false,
+            "misc_type": "summary_national_conference",
+            "is_international_journal": false,
+            "is_international_collaboration": false,
+            "rm:is_open_access": false
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/misc/47840032",
+            "@type": "misc",
+            "@reverse": "https://api.researchmap.jp/knomura/misc",
+            "rm:id": "47840032",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2024-09-19T00:18:16Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2025-06-20T09:43:03Z",
+            "paper_title": {
+                "ja": "ドメインに特化した意味空間を用いた潜在意味尺度構成法の妥当性",
+                "en": "Validity of latent semantic scaling with domain-specific semantic space"
+            },
+            "authors": {
+                "ja": [
+                    {
+                        "name": "小林美月"
+                    },
+                    {
+                        "name": "野村圭史"
+                    },
+                    {
+                        "name": "小杉考司"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Mizuki Kobayashi"
+                    },
+                    {
+                        "name": "Keishi Nomura"
+                    },
+                    {
+                        "name": "Koji E. Kosugi"
+                    }
+                ]
+            },
+            "publisher": {
+                "ja": "日本行動計量学会",
+                "en": "The Behaviormetric Society of Japan"
+            },
+            "publication_date": "2024-09",
+            "publication_name": {
+                "ja": "日本行動計量学会大会抄録集",
+                "en": "Proceedings of the Annual Meeting of the Behaviormetric Society of Japan"
+            },
+            "number": "52",
+            "starting_page": "200",
+            "ending_page": "203",
+            "languages": [
+                "jpn"
+            ],
+            "referee": false,
+            "invited": false,
+            "is_international_journal": false,
+            "is_international_collaboration": false,
+            "rm:is_open_access": false
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/misc/43215793",
+            "@type": "misc",
+            "@reverse": "https://api.researchmap.jp/knomura/misc",
+            "rm:id": "43215793",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2023-08-27T03:55:09Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2025-06-20T09:43:06Z",
+            "paper_title": {
+                "ja": "反応過程の個人差を考慮した画像データベース基準評定値付与法——心理計量モデルの形式的双対性の観点から——",
+                "en": "A method to assign normative ratings to image database considering individual differences in response process: From a viewpoint of the formal duality in psychometric models"
+            },
+            "authors": {
+                "ja": [
+                    {
+                        "name": "野村圭史"
+                    },
+                    {
+                        "name": "熊野史朗"
+                    },
+                    {
+                        "name": "岡田謙介"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Keishi Nomura"
+                    },
+                    {
+                        "name": "Shiro Kumano"
+                    },
+                    {
+                        "name": "Kensuke Okada"
+                    }
+                ]
+            },
+            "published_paper_owner_roles": [
+                "lead"
+            ],
+            "publisher": {
+                "ja": "日本行動計量学会",
+                "en": "The Behaviormetric Society of Japan"
+            },
+            "publication_date": "2021-08",
+            "publication_name": {
+                "ja": "日本行動計量学会大会抄録集",
+                "en": "Proceedings of the Annual Meeting of the Behaviormetric Society of Japan"
+            },
+            "number": "49",
+            "starting_page": "60",
+            "ending_page": "63",
+            "languages": [
+                "jpn"
+            ],
+            "referee": false,
+            "invited": false,
+            "is_international_journal": false,
+            "is_international_collaboration": false,
+            "rm:is_open_access": true,
+            "identifiers": {
+                "doi": [
+                    "10.20742/pbsj.49.0_60"
+                ],
+                "rm:research_project_id": [
+                    "30030970"
+                ]
+            },
+            "see_also": [
+                {
+                    "label": "doi",
+                    "@id": "https://doi.org/10.20742/pbsj.49.0_60",
+                    "is_downloadable": true
+                },
+                {
+                    "@id": "https://www.jstage.jst.go.jp/article/pbsj/49/0/49_60/_pdf/-char/ja",
+                    "label": "url",
+                    "is_downloadable": true
+                },
+                {
+                    "@id": "https://api.researchmap.jp/knomura/research_projects/30030970",
+                    "label": "rm:research_project_id"
+                }
+            ]
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/misc/45609135",
+            "@type": "misc",
+            "@reverse": "https://api.researchmap.jp/knomura/misc",
+            "rm:id": "45609135",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2024-02-17T04:17:30Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2025-06-20T09:43:09Z",
+            "paper_title": {
+                "ja": "情動評定値からの回答スタイル除去法",
+                "en": "Removing Response Style from Affective Ratings"
+            },
+            "authors": {
+                "ja": [
+                    {
+                        "name": "熊野史朗"
+                    },
+                    {
+                        "name": "野村圭史"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Shiro Kumano"
+                    },
+                    {
+                        "name": "Keishi Nomura"
+                    }
+                ]
+            },
+            "publisher": {
+                "ja": "一般社団法人 人工知能学会",
+                "en": "The Japanese Society for Artificial Intelligence"
+            },
+            "publication_date": "2020-06",
+            "publication_name": {
+                "ja": "人工知能学会全国大会論文集"
+            },
+            "volume": "34:4F3-OS-25b-01",
+            "starting_page": "1",
+            "ending_page": "2",
+            "languages": [
+                "jpn"
+            ],
+            "referee": false,
+            "invited": false,
+            "is_international_journal": false,
+            "is_international_collaboration": false,
+            "rm:is_open_access": true,
+            "identifiers": {
+                "doi": [
+                    "10.11517/pjsai.JSAI2020.0_4F3OS25b01"
+                ]
+            },
+            "see_also": [
+                {
+                    "label": "doi",
+                    "@id": "https://doi.org/10.11517/pjsai.JSAI2020.0_4F3OS25b01",
+                    "is_downloadable": true
+                },
+                {
+                    "@id": "https://www.jstage.jst.go.jp/article/pjsai/JSAI2020/0/JSAI2020_4F3OS25b01/_pdf/-char/ja",
+                    "label": "url",
+                    "is_downloadable": true
+                }
+            ]
+        }
+    ]
+}

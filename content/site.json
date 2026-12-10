@@ -1,0 +1,185 @@
+{
+  "researchmap_id": "knomura",
+  "site_url": "https://www.keishinomura.com",
+  "name_ja": "野村 圭史",
+  "name_en": "Keishi Nomura",
+  "name_reading": "Nomura Keishi",
+  "own_names": [
+    "野村圭史",
+    "Keishi Nomura",
+    "Nomura, K",
+    "Nomura, K.",
+    "K. Nomura",
+    "Nomura K"
+  ],
+  "affiliations": [
+    {
+      "org": "東洋大学 社会学部 メディアコミュニケーション学科",
+      "role": "助教"
+    },
+    {
+      "org": "NTTコミュニケーション科学基礎研究所 人間情報研究部",
+      "role": "客員研究員"
+    }
+  ],
+  "degree_and_fields": "修士（学術）　／　知能情報学・統計科学・図書館情報学",
+  "intro": "人間諸科学で用いられる数理モデルを対象に，その構造と応用の様態を記述・分類する研究を行っています。図書館情報学における分類と目録の考え方と，情報学における形式化の方法を足場にしています。",
+  "keywords": [
+    "オントロジー",
+    "多変量解析",
+    "分類学",
+    "データ可視化",
+    "項目反応理論",
+    "測定論",
+    "統計モデリング",
+    "図書館情報学"
+  ],
+  "cv_url": "https://drive.google.com/file/d/16bAHvbbdpFz8bGKHm5ZIsv3rASbf8TFr/view",
+  "research": [
+    {
+      "title": "数理モデルの形式的構造と使用様態",
+      "en": "Formal structure and usage modes of mathematical models",
+      "text": "人間諸科学で用いられる数理モデル群を統制された語彙のもとに記述する。"
+    },
+    {
+      "title": "研究データベースの分析と活用",
+      "en": "Analysis and use of research databases",
+      "text": "縦断的な行動データベースなど，公開された研究データを分析し活用する。"
+    },
+    {
+      "title": "コミュニケーション研究を支える分析技法",
+      "en": "Analytical techniques for communication research",
+      "text": "回答スタイルの除去，比較型尺度，潜在意味スケーリングなどの技法を開発する。"
+    }
+  ],
+  "featured": {
+    "comment": "researchmap で「主要な業績」に印を付けた論文があればそれを使い，なければ下の ids を使う。表示は新しい順。notes は各業績に添える一言。",
+    "ids": [
+      "55571805",
+      "50440144",
+      "49976081",
+      "42793249",
+      "24504705",
+      "19963593"
+    ],
+    "notes": {
+      "49976081": "日本パーソナリティ心理学会 奨励論文賞",
+      "24504705": "日米特許の基礎となった技術"
+    },
+    "awarded": [
+      "49976081"
+    ]
+  },
+  "teaching": [
+    {
+      "title": "プログラミング入門メディア",
+      "text": "Python 入門。個人プロジェクトと相互フィードバック",
+      "period": "2025年度〜"
+    },
+    {
+      "title": "メディアコミュニケーション学演習",
+      "text": "データ可視化と生成AIを主題とする実習型ゼミ",
+      "period": "2024年度〜"
+    },
+    {
+      "title": "メディアコミュニケーション学基礎演習・社会学基礎演習",
+      "text": "1年次の読解とアカデミックライティング",
+      "period": "2024年度〜"
+    },
+    {
+      "title": "メディアコミュニケーション学特講A",
+      "text": "R と ggplot によるデータ可視化",
+      "period": "2024年度"
+    },
+    {
+      "title": "メディア研究のためのデータ分析",
+      "text": "Excel によるデータリテラシーとグループ調査",
+      "period": "2024年度"
+    },
+    {
+      "title": "心理学データ解析基礎 1・2 ほか",
+      "text": "専修大学 人間科学部 兼任講師",
+      "period": "2023年度"
+    }
+  ],
+  "news": [
+    {
+      "date": "2026.12",
+      "text": "論文「二つの項目反応理論について」が『心理学評論』に掲載されました。"
+    },
+    {
+      "date": "2026.08",
+      "text": "共著論文が日本パーソナリティ心理学会 奨励論文賞を受賞しました。"
+    },
+    {
+      "date": "2026.03",
+      "text": "共同発明の特許出願が公開されました（特開2026-37104）。"
+    },
+    {
+      "date": "2025.11",
+      "text": "共訳書『欠測データの統計解析』（朝倉書店）が刊行されました。"
+    }
+  ],
+  "en": {
+    "comment": "英語ページの内容。ここにない項目は日本語版と共通。teaching を空にすると、英語ページでは担当授業の節を出さない。",
+    "affiliations": [
+      {
+        "org": "Department of Media and Communication, Faculty of Sociology, Toyo University",
+        "role": "Assistant Professor"
+      },
+      {
+        "org": "Human Information Science Laboratory, NTT Communication Science Laboratories",
+        "role": "Visiting Researcher"
+      }
+    ],
+    "degree_and_fields": "Informatics　/　Statistical science　/　Library and information science",
+    "intro": "I study the mathematical models used across the human sciences, describing and classifying their structure and modes of application. My work draws on classification and cataloguing in library and information science, and on formalization in informatics.",
+    "keywords": [
+      "Ontology",
+      "Multivariate analysis",
+      "Taxonomy",
+      "Data visualization",
+      "Item response theory",
+      "Measurement theory",
+      "Statistical modeling",
+      "Library and information science"
+    ],
+    "research": [
+      {
+        "title": "Formal structure and usage modes of mathematical models",
+        "text": "Describing the families of mathematical models used in the human sciences under a controlled vocabulary."
+      },
+      {
+        "title": "Analysis and use of research databases",
+        "text": "Analyzing and making use of openly available research data, including longitudinal behavioral databases."
+      },
+      {
+        "title": "Analytical techniques for communication research",
+        "text": "Developing techniques such as response-style removal, comparative scales, and latent semantic scaling."
+      }
+    ],
+    "featured_notes": {
+      "49976081": "Outstanding Paper Award (Early Career), Japan Society of Personality Psychology",
+      "24504705": "Basis of the Japanese and US patents"
+    },
+    "teaching": [],
+    "news": [
+      {
+        "date": "2026.12",
+        "text": "The paper “On the Two Item Response Theories” was published in Japanese Psychological Review."
+      },
+      {
+        "date": "2026.08",
+        "text": "A co-authored paper received the Outstanding Paper Award (Early Career) from the Japan Society of Personality Psychology."
+      },
+      {
+        "date": "2026.03",
+        "text": "A co-invented patent application was published in Japan (JP 2026-37104 A)."
+      },
+      {
+        "date": "2025.11",
+        "text": "The Japanese translation of Little and Rubin’s Statistical Analysis with Missing Data was published by Asakura Publishing (co-translator)."
+      }
+    ]
+  }
+}

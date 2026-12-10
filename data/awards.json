@@ -1,0 +1,204 @@
+{
+    "@context": "https://api.researchmap.jp/researcher.jsonld",
+    "@id": "https://api.researchmap.jp/knomura/awards?format=json&limit=100&start=1",
+    "@type": "awards",
+    "@reverse": "https://api.researchmap.jp/knomura",
+    "total_items": 4,
+    "items": [
+        {
+            "@id": "https://api.researchmap.jp/knomura/awards/54987331",
+            "@type": "awards",
+            "@reverse": "https://api.researchmap.jp/knomura/awards",
+            "rm:id": "54987331",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2026-09-18T04:38:31Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2026-09-18T04:38:31Z",
+            "award_name": {
+                "ja": "日本パーソナリティ心理学会奨励論文賞",
+                "en": "Outstanding Paper Award (Early Career), Japan Society of Personality Psychology"
+            },
+            "winners": {
+                "ja": [
+                    {
+                        "name": "丹亮人"
+                    },
+                    {
+                        "name": "野村圭史"
+                    },
+                    {
+                        "name": "分寺杏介"
+                    },
+                    {
+                        "name": "岡田謙介"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Yoshito Tan"
+                    },
+                    {
+                        "name": "Keishi Nomura"
+                    },
+                    {
+                        "name": "Kyosuke Bunji"
+                    },
+                    {
+                        "name": "Kensuke Okada"
+                    }
+                ]
+            },
+            "award_title": {
+                "ja": "パーソナリティ特性語の社会的望ましさの認知データベースの開発",
+                "en": "Development of Perceived Social Desirability Database for Personality Trait Words"
+            },
+            "association": {
+                "ja": "日本パーソナリティ心理学会",
+                "en": "Japan Society of Personality Psychology"
+            },
+            "award_date": "2026-08",
+            "award_type": "japan_society",
+            "address_country": "JPN",
+            "see_also": [
+                {
+                    "@id": "https://jspp.gr.jp/award-gakkai/",
+                    "label": "url"
+                }
+            ]
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/awards/44060672",
+            "@type": "awards",
+            "@reverse": "https://api.researchmap.jp/knomura/awards",
+            "rm:id": "44060672",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2023-11-17T04:56:40Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2026-09-18T04:50:55Z",
+            "award_name": {
+                "ja": "日本心理学会第87回大会若手の会企画シンポジウム「学部生・高校生プレゼンバトル」ベストプレゼンター（第二席；指導学生による受賞）",
+                "en": "Best Presenter Award (Second Place), Presentation Contest for Undergraduates and High School Students held by JPA Early Career Psychologists Network at the 87th Annual Meeting of the Japanese Psychological Association"
+            },
+            "winners": {
+                "ja": [
+                    {
+                        "name": "小林美月"
+                    },
+                    {
+                        "name": "野村圭史"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Mizuki Kobayashi"
+                    },
+                    {
+                        "name": "Keishi Nomura"
+                    }
+                ]
+            },
+            "award_title": {
+                "ja": "Latent Semantic Scaling (LSS)を用いて付与した感情極性値による不満度の予測",
+                "en": "Prediction of the degree of discontent by the emotional polarity value assigned using Latent Semantic Scaling (LSS)"
+            },
+            "association": {
+                "ja": "日本心理学会若手の会",
+                "en": "JPA Early Career Psychologists Network"
+            },
+            "award_date": "2023-11",
+            "award_type": "japan_society",
+            "address_country": "JPN",
+            "see_also": [
+                {
+                    "@id": "https://sites.google.com/view/jpaecp-lt?pli=1",
+                    "label": "url"
+                }
+            ]
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/awards/24549496",
+            "@type": "awards",
+            "@reverse": "https://api.researchmap.jp/knomura/awards",
+            "rm:id": "24549496",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2020-02-11T15:48:52Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2020-02-11T15:49:54Z",
+            "award_name": {
+                "ja": "広域科学専攻奨励賞",
+                "en": "Outstanding Graduate Student Award"
+            },
+            "winners": {
+                "ja": [
+                    {
+                        "name": "野村圭史"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Nomura, K"
+                    }
+                ]
+            },
+            "association": {
+                "ja": "東京大学大学院総合文化研究科広域科学専攻",
+                "en": "Life Sciences, Department of Multidisciplinary Sciences, Graduate School of Arts and Sciences, The University of Tokyo"
+            },
+            "award_date": "2020-03"
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/awards/3327973",
+            "@type": "awards",
+            "@reverse": "https://api.researchmap.jp/knomura/awards",
+            "rm:id": "3327973",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2019-04-12T05:12:42Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2023-02-01T09:57:24Z",
+            "award_name": {
+                "ja": "錯視・錯聴コンテスト入賞",
+                "en": "9th Illusion Contest Award"
+            },
+            "winners": {
+                "ja": [
+                    {
+                        "name": "野村圭史"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Keishi Nomura"
+                    }
+                ]
+            },
+            "winners_text": {
+                "ja": "野村圭史"
+            },
+            "association": {
+                "ja": "日本基礎心理学会",
+                "en": "Japanese Psychonomic Society"
+            },
+            "award_date": "2017-12"
+        }
+    ]
+}

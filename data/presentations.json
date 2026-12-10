@@ -1,0 +1,2251 @@
+{
+    "@context": "https://api.researchmap.jp/researcher.jsonld",
+    "@id": "https://api.researchmap.jp/knomura/presentations?format=json&limit=100&start=1",
+    "@type": "presentations",
+    "@reverse": "https://api.researchmap.jp/knomura",
+    "total_items": 32,
+    "items": [
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/51858519",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "51858519",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2025-12-15T03:35:21Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2025-12-15T03:36:10Z",
+            "presentation_title": {
+                "ja": "Sentiment-driven scale construction for a forced-choice item response theory model",
+                "en": "Sentiment-driven scale construction for a forced-choice item response theory model"
+            },
+            "presenters": {
+                "ja": [
+                    {
+                        "name": "Kensuke Okada"
+                    },
+                    {
+                        "name": "Yoshito Tan"
+                    },
+                    {
+                        "name": "Keishi Nomura"
+                    },
+                    {
+                        "name": "Kotaro Tsuchida"
+                    },
+                    {
+                        "name": "Kyosuke Bunji"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Kensuke Okada"
+                    },
+                    {
+                        "name": "Yoshito Tan"
+                    },
+                    {
+                        "name": "Keishi Nomura"
+                    },
+                    {
+                        "name": "Kotaro Tsuchida"
+                    },
+                    {
+                        "name": "Kyosuke Bunji"
+                    }
+                ]
+            },
+            "event": {
+                "ja": "The 13th Conference of the Asian Regional Section of the International Association for Statistical Computing (IASC-ARS 2025)",
+                "en": "The 13th Conference of the Asian Regional Section of the International Association for Statistical Computing (IASC-ARS 2025)"
+            },
+            "publication_date": "2025-12-04",
+            "from_event_date": "2025-12-04",
+            "to_event_date": "2025-12-06",
+            "invited": false,
+            "languages": [
+                "eng"
+            ],
+            "presentation_type": "oral_presentation",
+            "promoter": {
+                "ja": "The Asian Regional Section of the International Association for Statistical Computing (IASC-ARS)",
+                "en": "The Asian Regional Section of the International Association for Statistical Computing (IASC-ARS)"
+            },
+            "location": {
+                "ja": "Ho Chi Minh City",
+                "en": "Ho Chi Minh City"
+            },
+            "address_country": "VNM",
+            "is_international_presentation": true,
+            "is_international_collaboration": false,
+            "rm:is_open_access": false,
+            "see_also": [
+                {
+                    "@id": "https://drive.google.com/file/d/1QiDCoIH0tblBtUAV9Xjv_T62vRsatUN3/view?pli=1",
+                    "label": "url",
+                    "is_downloadable": false
+                }
+            ]
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/51467999",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "51467999",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2025-10-15T02:21:50Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2026-11-27T00:41:16Z",
+            "presentation_title": {
+                "ja": "Emotion in Art-Elicited Texts, Interpreted by GPT-4o: Self vs. Third-Person Perspectives",
+                "en": "Emotion in Art-Elicited Texts, Interpreted by GPT-4o: Self vs. Third-Person Perspectives"
+            },
+            "presenters": {
+                "ja": [
+                    {
+                        "name": "Hiromi Narimatsu"
+                    },
+                    {
+                        "name": "Xijia Wei"
+                    },
+                    {
+                        "name": "Keishi Nomura"
+                    },
+                    {
+                        "name": "Nadia Berthouze"
+                    },
+                    {
+                        "name": "Shiro Kumano"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Hiromi Narimatsu"
+                    },
+                    {
+                        "name": "Xijia Wei"
+                    },
+                    {
+                        "name": "Keishi Nomura"
+                    },
+                    {
+                        "name": "Nadia Berthouze"
+                    },
+                    {
+                        "name": "Shiro Kumano"
+                    }
+                ]
+            },
+            "event": {
+                "ja": "2025 13th International Conference on Affective Computing and Intelligent Interaction (ACII)",
+                "en": "2025 13th International Conference on Affective Computing and Intelligent Interaction (ACII)"
+            },
+            "publication_date": "2025-10-09",
+            "from_event_date": "2025-10-08",
+            "to_event_date": "2025-10-11",
+            "invited": false,
+            "languages": [
+                "eng"
+            ],
+            "presentation_type": "oral_presentation",
+            "promoter": {
+                "ja": "The Association for the Advancement of Affective Computing (AAAC)",
+                "en": "The Association for the Advancement of Affective Computing (AAAC)"
+            },
+            "location": {
+                "ja": "Canberra",
+                "en": "Canberra"
+            },
+            "address_country": "AUS",
+            "is_international_presentation": true,
+            "is_international_collaboration": true,
+            "rm:is_open_access": true,
+            "see_also": [
+                {
+                    "@id": "https://ieeexplore.ieee.org/document/11771771",
+                    "label": "url",
+                    "is_downloadable": false
+                },
+                {
+                    "@id": "https://discovery.ucl.ac.uk/id/eprint/10212370/1/ACII2025_Narimatsu_-3.pdf",
+                    "label": "url",
+                    "is_downloadable": true
+                }
+            ]
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/51076651",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "51076651",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2025-09-07T00:43:28Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2025-09-07T00:47:32Z",
+            "presentation_title": {
+                "ja": "単語埋め込みを用いた潜在意味スケーリングによる情動語の感情価－覚醒度平面上での可視化",
+                "en": "Visualizing emotional words on valence–arousal plane via latent semantic scaling based on word embeddings"
+            },
+            "presenters": {
+                "ja": [
+                    {
+                        "name": "小林美月"
+                    },
+                    {
+                        "name": "野村圭史"
+                    },
+                    {
+                        "name": "小杉考司"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Mizuki Kobayashi"
+                    },
+                    {
+                        "name": "Keishi Nomura"
+                    },
+                    {
+                        "name": "Koji Kosugi"
+                    }
+                ]
+            },
+            "event": {
+                "ja": "日本行動計量学会大会第53回大会",
+                "en": "Proceedings of the Annual Meeting of the Behaviormetric Society of Japan"
+            },
+            "publication_date": "2025-09-01",
+            "from_event_date": "2025-08-29",
+            "to_event_date": "2025-09-01",
+            "invited": false,
+            "languages": [
+                "jpn"
+            ],
+            "presentation_type": "oral_presentation",
+            "promoter": {
+                "ja": "日本行動計量学会",
+                "en": "The Behaviormetric Society of Japan"
+            },
+            "location": {
+                "ja": "神奈川",
+                "en": "Kanagawa"
+            },
+            "address_country": "JPN",
+            "is_international_presentation": false,
+            "is_international_collaboration": false,
+            "rm:is_open_access": false
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/50657274",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "50657274",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2025-07-18T12:18:52Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2025-07-18T12:18:52Z",
+            "presentation_title": {
+                "en": "Desirability-matched Thurstonian IRT scale construction leveraging sentiment analysis"
+            },
+            "presenters": {
+                "en": [
+                    {
+                        "name": "Kensuke Okada"
+                    },
+                    {
+                        "name": "Yoshito Tan"
+                    },
+                    {
+                        "name": "Keishi Nomura"
+                    },
+                    {
+                        "name": "Kotaro Tsuchida"
+                    },
+                    {
+                        "name": "Kyosuke Bunji"
+                    }
+                ]
+            },
+            "event": {
+                "en": "International Meeting of the Psychometric Society (IMPS) 2025"
+            },
+            "publication_date": "2025-07-18",
+            "from_event_date": "2025-07-14",
+            "to_event_date": "2025-07-18",
+            "invited": false,
+            "languages": [
+                "eng"
+            ],
+            "presentation_type": "oral_presentation",
+            "promoter": {
+                "en": "The Psychometric Society"
+            },
+            "location": {
+                "en": "Minnesota"
+            },
+            "address_country": "USA",
+            "is_international_presentation": true,
+            "is_international_collaboration": false,
+            "rm:is_open_access": false
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/50657245",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "50657245",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2025-07-18T12:09:36Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2025-07-18T12:10:11Z",
+            "presentation_title": {
+                "ja": "Testing Russell's Affect Circumplex in Corpora: Latent Semantic Scaling Approach",
+                "en": "Testing Russell's Affect Circumplex in Corpora: Latent Semantic Scaling Approach"
+            },
+            "presenters": {
+                "ja": [
+                    {
+                        "name": "Mizuki Kobayashi"
+                    },
+                    {
+                        "name": "Keishi Nomura"
+                    },
+                    {
+                        "name": "Koji Kosugi"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Mizuki Kobayashi"
+                    },
+                    {
+                        "name": "Keishi Nomura"
+                    },
+                    {
+                        "name": "Koji Kosugi"
+                    }
+                ]
+            },
+            "event": {
+                "ja": "International Meeting of the Psychometric Society (IMPS) 2025",
+                "en": "International Meeting of the Psychometric Society (IMPS) 2025"
+            },
+            "publication_date": "2025-07-15",
+            "from_event_date": "2025-07-14",
+            "to_event_date": "2025-07-18",
+            "invited": false,
+            "languages": [
+                "eng"
+            ],
+            "presentation_type": "poster_presentation",
+            "promoter": {
+                "ja": "The Psychometric Society",
+                "en": "The Psychometric Society"
+            },
+            "location": {
+                "ja": "Minnesota",
+                "en": "Minnesota"
+            },
+            "address_country": "USA",
+            "is_international_presentation": true,
+            "is_international_collaboration": false,
+            "rm:is_open_access": false
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/48291094",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "48291094",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2024-10-25T14:30:12Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2024-10-25T14:30:12Z",
+            "presentation_title": {
+                "en": "Application of latent semantic scaling to high-dimensional text data for personality assessment"
+            },
+            "presenters": {
+                "en": [
+                    {
+                        "name": "Yoshito Tan"
+                    },
+                    {
+                        "name": "Keishi Nomura"
+                    },
+                    {
+                        "name": "Kensuke Okada"
+                    }
+                ]
+            },
+            "event": {
+                "en": "18th International Joint Conference CFE-CMStatistics"
+            },
+            "publication_date": "2024-12-16",
+            "from_event_date": "2024-12-14",
+            "to_event_date": "2024-12-16",
+            "invited": false,
+            "languages": [
+                "eng"
+            ],
+            "presentation_type": "oral_presentation",
+            "promoter": {
+                "en": "CFEnetwork, CMStatistics, and King's College London"
+            },
+            "location": {
+                "en": "London"
+            },
+            "address_country": "GBR",
+            "is_international_presentation": true,
+            "is_international_collaboration": false,
+            "rm:is_open_access": false
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/47840566",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "47840566",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2024-09-19T00:39:15Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2024-09-19T00:39:15Z",
+            "presentation_title": {
+                "ja": "自然言語処理技術を用いた比較型心理測定尺度構築のための項目の社会的望ましさの予測",
+                "en": "Prediction of social desirability of items for comparative psychological scaling using natural language processing technique"
+            },
+            "presenters": {
+                "ja": [
+                    {
+                        "name": "丹亮人"
+                    },
+                    {
+                        "name": "野村圭史"
+                    },
+                    {
+                        "name": "岡田謙介"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Yoshito Tan"
+                    },
+                    {
+                        "name": "Keishi Nomura"
+                    },
+                    {
+                        "name": "Kensuke Okada"
+                    }
+                ]
+            },
+            "event": {
+                "ja": "日本行動計量学会第52回大会",
+                "en": "The 52nd Annual Meeting of the Behaviormetric Society of Japannd Ann"
+            },
+            "publication_date": "2024-09-13",
+            "from_event_date": "2024-09-11",
+            "to_event_date": "2024-09-13",
+            "invited": false,
+            "languages": [
+                "jpn"
+            ],
+            "presentation_type": "oral_presentation",
+            "promoter": {
+                "ja": "日本行動計量学会",
+                "en": "The Behaviormetric Society of Japan"
+            },
+            "location": {
+                "ja": "大阪",
+                "en": "Osaka"
+            },
+            "address_country": "JPN",
+            "is_international_presentation": false,
+            "is_international_collaboration": false,
+            "rm:is_open_access": false
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/47840505",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "47840505",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2024-09-19T00:34:24Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2024-09-19T00:34:24Z",
+            "presentation_title": {
+                "ja": "比較型心理測定の統計モデルと尺度構成技術",
+                "en": "Statistical model and scaling technique for comparative psychological measurement"
+            },
+            "presenters": {
+                "ja": [
+                    {
+                        "name": "岡田謙介"
+                    },
+                    {
+                        "name": "分寺杏介"
+                    },
+                    {
+                        "name": "丹亮人"
+                    },
+                    {
+                        "name": "野村圭史"
+                    },
+                    {
+                        "name": "清水裕士"
+                    },
+                    {
+                        "name": "小杉考司"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Kensuke Okada"
+                    },
+                    {
+                        "name": "Kyosuke Bunji"
+                    },
+                    {
+                        "name": "Yoshito Tan"
+                    },
+                    {
+                        "name": "Keishi Nomura"
+                    },
+                    {
+                        "name": "Hiroshi Shimizu"
+                    },
+                    {
+                        "name": "Koji E. Kosugi"
+                    }
+                ]
+            },
+            "event": {
+                "ja": "日本行動計量学会第52回大会",
+                "en": "The 52nd Annual Meeting of the Behaviormetric Society of Japan"
+            },
+            "publication_date": "2024-09-13",
+            "from_event_date": "2024-09-11",
+            "to_event_date": "2024-09-13",
+            "invited": false,
+            "languages": [
+                "jpn"
+            ],
+            "presentation_type": "public_symposium",
+            "promoter": {
+                "ja": "日本行動計量学会",
+                "en": "The Behaviormetric Society of Japan"
+            },
+            "location": {
+                "ja": "大阪",
+                "en": "Osaka"
+            },
+            "address_country": "JPN",
+            "is_international_presentation": false,
+            "is_international_collaboration": false,
+            "rm:is_open_access": false
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/47840220",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "47840220",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2024-09-19T00:25:10Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2024-09-19T00:25:10Z",
+            "presentation_title": {
+                "ja": "ドメインに特化した意味空間を用いた潜在意味尺度構成法の妥当性",
+                "en": "Validity of latent semantic scaling with domain-specific semantic space"
+            },
+            "presenters": {
+                "ja": [
+                    {
+                        "name": "小林美月"
+                    },
+                    {
+                        "name": "野村圭史"
+                    },
+                    {
+                        "name": "小杉考司"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Mizuki Kobayashi"
+                    },
+                    {
+                        "name": "Keishi Nomura"
+                    },
+                    {
+                        "name": "Koji E. Kosugi"
+                    }
+                ]
+            },
+            "event": {
+                "ja": "日本行動計量学会第52回大会",
+                "en": "The 52nd Annual Meeting of the Behaviormetric Society"
+            },
+            "publication_date": "2024-09-13",
+            "from_event_date": "2024-09-11",
+            "to_event_date": "2024-09-13",
+            "invited": false,
+            "languages": [
+                "jpn"
+            ],
+            "presentation_type": "oral_presentation",
+            "promoter": {
+                "ja": "日本行動計量学会",
+                "en": "The Behaviormetric Society of Japan"
+            },
+            "location": {
+                "ja": "大阪",
+                "en": "Osaka"
+            },
+            "address_country": "JPN",
+            "is_international_presentation": false,
+            "is_international_collaboration": false,
+            "rm:is_open_access": false
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/47839950",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "47839950",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2024-09-19T00:10:59Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2024-12-15T11:42:43Z",
+            "presentation_title": {
+                "ja": "潜在意味尺度構成法を用いて付与した感情極性値による不満度の予測",
+                "en": "Prediction of the degree of discontent by the emotional polarity value assigned using latent semantic scaling"
+            },
+            "presenters": {
+                "ja": [
+                    {
+                        "name": "小林美月"
+                    },
+                    {
+                        "name": "野村圭史"
+                    },
+                    {
+                        "name": "小杉考司"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Mizuki Kobayashi"
+                    },
+                    {
+                        "name": "Keishi Nomura"
+                    },
+                    {
+                        "name": "Koji E. Kosugi"
+                    }
+                ]
+            },
+            "event": {
+                "ja": "日本心理学会第88回大会",
+                "en": "The 88th Annual Convention of the Japanese Psychological Association"
+            },
+            "publication_date": "2024-09-06",
+            "from_event_date": "2024-09-06",
+            "to_event_date": "2024-09-08",
+            "invited": false,
+            "languages": [
+                "jpn"
+            ],
+            "presentation_type": "poster_presentation",
+            "promoter": {
+                "ja": "日本心理学会",
+                "en": "The Japanese Psychological Association"
+            },
+            "location": {
+                "ja": "熊本",
+                "en": "Kumamoto"
+            },
+            "address_country": "JPN",
+            "is_international_presentation": false,
+            "is_international_collaboration": false,
+            "rm:is_open_access": false
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/45580202",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "45580202",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2024-02-12T10:16:35Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2024-02-12T10:16:35Z",
+            "presentation_title": {
+                "ja": "The Dual Use of Item Response Theory",
+                "en": "The Dual Use of Item Response Theory"
+            },
+            "presenters": {
+                "ja": [
+                    {
+                        "name": "Keishi Nomura"
+                    },
+                    {
+                        "name": "Shiro Kumano"
+                    },
+                    {
+                        "name": "Kensuke Okada"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Keishi Nomura"
+                    },
+                    {
+                        "name": "Shiro Kumano"
+                    },
+                    {
+                        "name": "Kensuke Okada"
+                    }
+                ]
+            },
+            "event": {
+                "ja": "The 29th Australasian Mathematical Psychology Conference",
+                "en": "The 29th Australasian Mathematical Psychology Conference"
+            },
+            "publication_date": "2024-02-09",
+            "from_event_date": "2024-02-07",
+            "to_event_date": "2024-02-09",
+            "invited": false,
+            "languages": [
+                "eng"
+            ],
+            "presentation_type": "oral_presentation",
+            "promoter": {
+                "ja": "The Australian Society for Mathematical Psychology",
+                "en": "The Australian Society for Mathematical Psychology"
+            },
+            "location": {
+                "ja": "Perth",
+                "en": "Perth"
+            },
+            "address_country": "AUS",
+            "is_international_presentation": true,
+            "is_international_collaboration": false,
+            "rm:is_open_access": false,
+            "see_also": [
+                {
+                    "is_downloadable": false,
+                    "@id": "https://mcusercontent.com/4104a3eb7689c4c966844c5af/files/d822f8ea-cce5-a3eb-62ab-7e49cbff6761/AMPC2024_Handbook_website.02.pdf",
+                    "label": "url"
+                }
+            ]
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/48711246",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "48711246",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2024-12-15T11:37:48Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2024-12-15T11:39:49Z",
+            "presentation_title": {
+                "ja": "Latent Semantic Scaling (LSS)を用いて付与した感情極性値による不満度の予測",
+                "en": "Prediction of the degree of discontent by the emotional polarity value assigned using Latent Semantic Scaling (LSS)"
+            },
+            "presenters": {
+                "ja": [
+                    {
+                        "name": "小林美月"
+                    },
+                    {
+                        "name": "野村圭史"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Mizuki Kobayashi"
+                    },
+                    {
+                        "name": "Keishi Nomura"
+                    }
+                ]
+            },
+            "event": {
+                "ja": "日本心理学会第87回大会若手の会企画シンポジウム「学部生・高校生プレゼンバトル」",
+                "en": "Presentation Contest for Undergraduates and High School Students held by JPA Early Career Psychologists Network at the 87th Annual Meeting of the Japanese Psychological Association"
+            },
+            "from_event_date": "2023-09-15",
+            "to_event_date": "2023-10-17",
+            "invited": false,
+            "languages": [
+                "jpn"
+            ],
+            "presentation_type": "oral_presentation",
+            "promoter": {
+                "ja": "日本心理学会若手の会",
+                "en": "JPA Early Career Psychologists Network"
+            },
+            "location": {
+                "ja": "Confitの動画公開システムによるオンデマンド方式での開催",
+                "en": "Hosted via on-demand delivery through Confit's video publishing system"
+            },
+            "address_country": "JPN",
+            "is_international_presentation": false,
+            "is_international_collaboration": false,
+            "rm:is_open_access": false,
+            "see_also": [
+                {
+                    "is_downloadable": false,
+                    "@id": "https://sites.google.com/view/jpaecp-lt/2023",
+                    "label": "url"
+                }
+            ]
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/41761275",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "41761275",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2023-03-17T05:49:32Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2024-06-07T01:19:08Z",
+            "presentation_title": {
+                "ja": "人間諸科学における項目反応の数学的構造とその再解釈",
+                "en": "Mathematical structures of item response and their reinterpretations in human sciences"
+            },
+            "presenters": {
+                "ja": [
+                    {
+                        "name": "野村圭史"
+                    },
+                    {
+                        "name": "熊野史朗"
+                    },
+                    {
+                        "name": "岡田謙介"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Keishi Nomura"
+                    },
+                    {
+                        "name": "Shiro Kumano"
+                    },
+                    {
+                        "name": "Kensuke Okada"
+                    }
+                ]
+            },
+            "event": {
+                "ja": "複雑な構造をもつデータに対する多変量解析法に関する研究会",
+                "en": "Seminar on methods of multivariate analysis for data with complex structures"
+            },
+            "publication_date": "2023-03-10",
+            "from_event_date": "2023-03-10",
+            "to_event_date": "2023-03-10",
+            "invited": false,
+            "languages": [
+                "jpn"
+            ],
+            "presentation_type": "oral_presentation",
+            "promoter": {
+                "ja": "統計数理研究所",
+                "en": "The Institute of Statistical Mathematics"
+            },
+            "location": {
+                "ja": "立川市",
+                "en": "Tachikawa"
+            },
+            "address_country": "JPN",
+            "is_international_presentation": false,
+            "is_international_collaboration": false,
+            "rm:is_open_access": false
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/39213661",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "39213661",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2022-07-26T17:25:27Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2022-07-26T17:25:27Z",
+            "presentation_title": {
+                "en": "Nontrivial predictive asymmetries among decision models and where they come from"
+            },
+            "presenters": {
+                "en": [
+                    {
+                        "name": "Keishi Nomura"
+                    },
+                    {
+                        "name": "Kensuke Okada"
+                    }
+                ]
+            },
+            "event": {
+                "en": "The 2022 edition of the annual joint meeting of the Society for Mathematical Psychology and the International Conference on Cognitive Modeling (In-person MathPsych/ICCM 2022)"
+            },
+            "publication_date": "2022-07-26",
+            "from_event_date": "2022-07-23",
+            "to_event_date": "2022-07-27",
+            "invited": false,
+            "languages": [
+                "eng"
+            ],
+            "presentation_type": "oral_presentation",
+            "promoter": {
+                "en": "Society for Mathematical Psychology"
+            },
+            "location": {
+                "en": "Toronto"
+            },
+            "address_country": "CAN",
+            "is_international_presentation": true,
+            "is_international_collaboration": false,
+            "rm:is_open_access": false,
+            "identifiers": {
+                "rm:research_project_id": [
+                    "30030970"
+                ]
+            },
+            "see_also": [
+                {
+                    "@id": "https://api.researchmap.jp/knomura/research_projects/30030970",
+                    "label": "rm:research_project_id"
+                }
+            ]
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/39213659",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "39213659",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2022-07-26T17:19:14Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2025-07-18T12:10:38Z",
+            "presentation_title": {
+                "en": "A simple method for handling reflection invariance in Bayesian IRT"
+            },
+            "presenters": {
+                "en": [
+                    {
+                        "name": "Keishi Nomura"
+                    },
+                    {
+                        "name": "Shiro Kumano"
+                    },
+                    {
+                        "name": "Kensuke Okada"
+                    }
+                ]
+            },
+            "event": {
+                "en": "International Meeting of the Psychometric Society (IMPS) 2022"
+            },
+            "publication_date": "2022-07-12",
+            "from_event_date": "2022-07-11",
+            "to_event_date": "2022-07-15",
+            "invited": false,
+            "languages": [
+                "eng"
+            ],
+            "presentation_type": "oral_presentation",
+            "promoter": {
+                "en": "The Psychometric Society"
+            },
+            "location": {
+                "en": "Bologna"
+            },
+            "address_country": "ITA",
+            "is_international_presentation": true,
+            "is_international_collaboration": false,
+            "rm:is_open_access": false,
+            "identifiers": {
+                "rm:research_project_id": [
+                    "30030970"
+                ]
+            },
+            "see_also": [
+                {
+                    "@id": "https://api.researchmap.jp/knomura/research_projects/30030970",
+                    "label": "rm:research_project_id"
+                }
+            ]
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/36538438",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "36538438",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2022-03-20T05:33:31Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2025-12-15T03:36:49Z",
+            "presentation_title": {
+                "en": "A technical note on model ontology via multidimensional scaling"
+            },
+            "presenters": {
+                "en": [
+                    {
+                        "name": "Keishi Nomura"
+                    },
+                    {
+                        "name": "Kensuke Okada"
+                    }
+                ]
+            },
+            "event": {
+                "en": "The 11th Conference of the Asian Regional Section of the International Association for Statistical Computing (IASC-ARS 2022)"
+            },
+            "publication_date": "2022-02-22",
+            "from_event_date": "2022-02-21",
+            "to_event_date": "2022-02-24",
+            "invited": false,
+            "languages": [
+                "eng"
+            ],
+            "presentation_type": "oral_presentation",
+            "promoter": {
+                "en": "The Asian Regional Section of the International Association for Statistical Computing (IASC-ARS)"
+            },
+            "location": {
+                "en": "Kyoto"
+            },
+            "address_country": "JPN",
+            "is_international_presentation": true,
+            "is_international_collaboration": false,
+            "rm:is_open_access": false,
+            "identifiers": {
+                "rm:research_project_id": [
+                    "30030970"
+                ]
+            },
+            "see_also": [
+                {
+                    "@id": "https://api.researchmap.jp/knomura/research_projects/30030970",
+                    "label": "rm:research_project_id"
+                }
+            ]
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/33533941",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "33533941",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2021-09-02T07:09:38Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2024-09-19T00:27:01Z",
+            "presentation_title": {
+                "ja": "反応過程の個人差を考慮した画像データベース基準評定値付与法—心理計量モデルの形式的双対性の観点から—",
+                "en": "A method to assign normative ratings to image database considering individual differences in response process: From a viewpoint of the formal duality in psychometric models"
+            },
+            "presenters": {
+                "ja": [
+                    {
+                        "name": "野村圭史"
+                    },
+                    {
+                        "name": "熊野史朗"
+                    },
+                    {
+                        "name": "岡田謙介"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Keishi Nomura"
+                    },
+                    {
+                        "name": "Shiro Kumano"
+                    },
+                    {
+                        "name": "Kensuke Okada"
+                    }
+                ]
+            },
+            "event": {
+                "ja": "日本行動計量学会第49回大会",
+                "en": "The 49th Annual Meeting of the Behaviormetric Society"
+            },
+            "publication_date": "2021-08-31",
+            "from_event_date": "2021-08-31",
+            "to_event_date": "2021-09-02",
+            "invited": false,
+            "languages": [
+                "jpn"
+            ],
+            "presentation_type": "oral_presentation",
+            "promoter": {
+                "ja": "日本行動計量学会",
+                "en": "The Behaviormetric Society of Japan"
+            },
+            "location": {
+                "ja": "オンラインでの開催（Zoom）",
+                "en": "held online on Zoom"
+            },
+            "address_country": "JPN",
+            "is_international_presentation": false,
+            "is_international_collaboration": false,
+            "rm:is_open_access": false,
+            "identifiers": {
+                "rm:research_project_id": [
+                    "30030970"
+                ]
+            },
+            "see_also": [
+                {
+                    "@id": "https://api.researchmap.jp/knomura/research_projects/30030970",
+                    "label": "rm:research_project_id"
+                }
+            ]
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/33125934",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "33125934",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2021-07-17T10:06:29Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2021-07-17T10:15:25Z",
+            "presentation_title": {
+                "ja": "VRにおける経験の測定の問題を考える：臨場感をめぐる方法論的諸問題",
+                "en": "Revisiting measurement of the experience in VR: Methodological issues on presence"
+            },
+            "presenters": {
+                "ja": [
+                    {
+                        "name": "野村圭史"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Keishi Nomura"
+                    }
+                ]
+            },
+            "event": {
+                "ja": "先端VRドクトラルシンポジウム",
+                "en": "Doctoral Symposium on Advanced VR"
+            },
+            "publication_date": "2021-07-16",
+            "invited": true,
+            "languages": [
+                "jpn"
+            ],
+            "presentation_type": "nominated_symposium",
+            "promoter": {
+                "ja": "東京大学バーチャルリアリティ教育研究センター",
+                "en": "Virtual Reality Educational Research Center"
+            },
+            "location": {
+                "ja": "オンラインでの開催（Zoom）",
+                "en": "held online on Zoom"
+            },
+            "is_international_presentation": false,
+            "rm:is_open_access": false
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/30000404",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "30000404",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2020-09-08T07:13:14Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2023-08-27T06:39:15Z",
+            "presentation_title": {
+                "ja": "2パラメータロジスティックモデル群を統合的に記述する理論枠組み",
+                "en": "A unified theoretical framework for describing two-parameter logistic models"
+            },
+            "presenters": {
+                "ja": [
+                    {
+                        "name": "野村圭史"
+                    },
+                    {
+                        "name": "岡田謙介"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Nomura, K"
+                    },
+                    {
+                        "name": "Okada, K"
+                    }
+                ]
+            },
+            "event": {
+                "ja": "日本計算機統計学会若手セミナー",
+                "en": "Seminar for Early Career Researchers in Japanese Society of Computational Statistics"
+            },
+            "publication_date": "2020-09-06",
+            "from_event_date": "2020-09-06",
+            "to_event_date": "2020-09-07",
+            "invited": false,
+            "languages": [
+                "jpn"
+            ],
+            "presentation_type": "oral_presentation",
+            "promoter": {
+                "ja": "日本計算機統計学会",
+                "en": "Japanese Society of Computational Statistics"
+            },
+            "location": {
+                "ja": "オンラインでの開催（Zoom）",
+                "en": "held online on Zoom"
+            },
+            "is_international_presentation": false,
+            "rm:is_open_access": false
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/45609155",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "45609155",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2024-02-17T04:25:04Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2024-02-17T04:26:21Z",
+            "presentation_title": {
+                "ja": "情動評定値からの回答スタイル除去法",
+                "en": "Removing Response Style from Affective Ratings"
+            },
+            "presenters": {
+                "ja": [
+                    {
+                        "name": "熊野史朗"
+                    },
+                    {
+                        "name": "野村圭史"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Shiro Kumano"
+                    },
+                    {
+                        "name": "Keishi Nomura"
+                    }
+                ]
+            },
+            "event": {
+                "ja": "人工知能学会第34回全国大会",
+                "en": "The 34th Annual Conference of the Japanese Society for Artificial Intelligence, 2020"
+            },
+            "publication_date": "2020-06-12",
+            "from_event_date": "2020-06-09",
+            "to_event_date": "2020-06-12",
+            "invited": false,
+            "languages": [
+                "jpn"
+            ],
+            "presentation_type": "oral_presentation",
+            "promoter": {
+                "ja": "一般社団法人 人工知能学会",
+                "en": "The Japanese Society for Artificial Intelligence"
+            },
+            "location": {
+                "ja": "オンラインでの開催（Zoom）",
+                "en": "held online on Zoom"
+            },
+            "address_country": "JPN",
+            "is_international_presentation": false,
+            "is_international_collaboration": false,
+            "rm:is_open_access": true,
+            "see_also": [
+                {
+                    "is_downloadable": true,
+                    "@id": "https://www.jstage.jst.go.jp/article/pjsai/JSAI2020/0/JSAI2020_4F3OS25b01/_pdf/-char/ja",
+                    "label": "url"
+                }
+            ]
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/18058929",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "18058929",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2019-11-24T21:07:55Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2019-11-24T21:18:55Z",
+            "presentation_title": {
+                "ja": "情動評定値からの回答スタイル除去",
+                "en": "Response style removal from affective ratings"
+            },
+            "presenters": {
+                "ja": [
+                    {
+                        "name": "熊野史朗"
+                    },
+                    {
+                        "name": "野村圭史"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Kumano, S"
+                    },
+                    {
+                        "name": "Nomura, K"
+                    }
+                ]
+            },
+            "presenters_text": {
+                "ja": "熊野史朗・野村圭史",
+                "en": "Kumano, S. & Nomura, K."
+            },
+            "event": {
+                "ja": "電子情報通信学会HCGシンポジウム",
+                "en": "IEICE Human Communication Group Symposium"
+            },
+            "publication_date": "2019-12-11",
+            "invited": false,
+            "languages": [
+                "jpn"
+            ],
+            "presentation_type": "oral_presentation",
+            "promoter": {
+                "ja": "電子情報通信学会",
+                "en": "The Institute of Electronics, Information and Communication Engineers"
+            },
+            "location": {
+                "ja": "広島，日本",
+                "en": "Hiroshima, Japan"
+            },
+            "is_international_presentation": false,
+            "rm:is_open_access": false
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/50440267",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "50440267",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2025-06-20T10:01:37Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2025-06-20T10:13:09Z",
+            "presentation_title": {
+                "ja": "Multitask item response models for response bias removal from affective ratings",
+                "en": "Multitask item response models for response bias removal from affective ratings"
+            },
+            "presenters": {
+                "ja": [
+                    {
+                        "name": "Shiro Kumano"
+                    },
+                    {
+                        "name": "Keishi Nomura"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Shiro Kumano"
+                    },
+                    {
+                        "name": "Keishi Nomura"
+                    }
+                ]
+            },
+            "event": {
+                "ja": "8th International Conference on Affective Computing and Intelligent Interaction (ACII 2019)",
+                "en": "8th International Conference on Affective Computing and Intelligent Interaction (ACII 2019)"
+            },
+            "publication_date": "2019-09",
+            "from_event_date": "2019-09-04",
+            "to_event_date": "2019-09-06",
+            "invited": false,
+            "languages": [
+                "eng"
+            ],
+            "presentation_type": "oral_presentation",
+            "promoter": {
+                "ja": "The Association for the Advancement of Affective Computing (AAAC)",
+                "en": "The Association for the Advancement of Affective Computing (AAAC)"
+            },
+            "location": {
+                "ja": "Cambridge",
+                "en": "Cambridge"
+            },
+            "address_country": "GBR",
+            "description": {
+                "en": "Response style (RS) is a tendency to choose specific categories regardless of content, e.g. extreme or midpoint categories. It degrades the validity of the analysis of subjective ratings such as correlation and variance-based analyses. However, the computational removal of RS has received little attention from the affective computing community. RS removal techniques have been proposed in areas such as marketing research. However, most of these techniques do not exploit the content-independence of RS; i.e. it should be observed consistently in various tasks, such as affective judgment tasks and standard psychological questionnaires. Therefore, this paper proposes a multitask RS removal method. An individual’s responses in multiple tasks are modeled using task-independent RS parameters, and task-dependent parameters, including the item and respondent’s characteristic parameters based on item response models (IRM). Through Bayesian modeling, we observed that: i) the proposed model outperformed traditional IRMs in terms of predictive accuracy; ii) our multitask framework estimated RS with higher precision than previous single-task-based RS removal methods; iii) our model replicated Japanese midpoint RS, which has been demonstrated repeatedly in previous cross-cultural studies; and iv) RS-removed predictive ratings showed higher inter-rater agreement than those including RS in valence/arousal judgment tasks."
+            },
+            "is_international_presentation": true,
+            "is_international_collaboration": false,
+            "rm:is_open_access": false,
+            "see_also": [
+                {
+                    "is_downloadable": false,
+                    "@id": "https://ieeexplore.ieee.org/document/8925539",
+                    "label": "url"
+                }
+            ]
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/12223267",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "12223267",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2019-07-26T03:16:06Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2019-07-26T03:18:42Z",
+            "presentation_title": {
+                "ja": "Bayesian item response model with condition-specific parameters for evaluating the differential effects of perspective-taking on emotional sharing",
+                "en": "Bayesian item response model with condition-specific parameters for evaluating the differential effects of perspective-taking on emotional sharing"
+            },
+            "presenters": {
+                "ja": [
+                    {
+                        "name": "Nomura, K"
+                    },
+                    {
+                        "name": "Murata, A"
+                    },
+                    {
+                        "name": "Yotsumoto, Y"
+                    },
+                    {
+                        "name": "Kumano, S"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Nomura, K"
+                    },
+                    {
+                        "name": "Murata, A"
+                    },
+                    {
+                        "name": "Yotsumoto, Y"
+                    },
+                    {
+                        "name": "Kumano, S"
+                    }
+                ]
+            },
+            "presenters_text": {
+                "ja": "Nomura, K., Murata, A., Yotsumoto, Y., & Kumano, S.",
+                "en": "Nomura, K., Murata, A., Yotsumoto, Y., & Kumano, S."
+            },
+            "event": {
+                "ja": "The 41st Anuual Conference of the Cognitive Science Society",
+                "en": "The 41st Anuual Conference of the Cognitive Science Society"
+            },
+            "publication_date": "2019-07-25",
+            "invited": false,
+            "languages": [
+                "eng"
+            ],
+            "presentation_type": "poster_presentation",
+            "promoter": {
+                "ja": "Cognitive Science Society",
+                "en": "Cognitive Science Society"
+            },
+            "location": {
+                "ja": "Montreal, Quebec, Canada",
+                "en": "Montreal, Quebec, Canada"
+            },
+            "is_international_presentation": true,
+            "rm:is_open_access": false,
+            "see_also": [
+                {
+                    "is_downloadable": false,
+                    "label": "url",
+                    "@id": "https://cognitivesciencesociety.org/wp-content/uploads/2019/07/cogsci19_proceedings-8July2019-compressed.pdf"
+                }
+            ]
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/20289665",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "20289665",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2019-12-08T20:35:38Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2019-12-08T20:35:39Z",
+            "presentation_title": {
+                "ja": "Multitask partial credit model with response style revealed extreme / midpoint response styles in the socio-moral image database (SMID)",
+                "en": "Multitask partial credit model with response style revealed extreme / midpoint response styles in the socio-moral image database (SMID)"
+            },
+            "presenters": {
+                "ja": [
+                    {
+                        "name": "Nomura, K"
+                    },
+                    {
+                        "name": "Kumano, S"
+                    },
+                    {
+                        "name": "Yotsumoto, Y"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Nomura, K"
+                    },
+                    {
+                        "name": "Kumano, S"
+                    },
+                    {
+                        "name": "Yotsumoto, Y"
+                    }
+                ]
+            },
+            "presenters_text": {
+                "ja": "Nomura, K., Kumano, S., & Yotsumoto, Y.",
+                "en": "Nomura, K., Kumano, S., & Yotsumoto, Y."
+            },
+            "event": {
+                "ja": "The 52nd Annual Meeting of the Society for Mathematical Psychology",
+                "en": "The 52nd Annual Meeting of the Society for Mathematical Psychology"
+            },
+            "publication_date": "2019-07-20",
+            "invited": false,
+            "languages": [
+                "eng"
+            ],
+            "presentation_type": "poster_presentation",
+            "promoter": {
+                "ja": "Society for Mathematical Psychology",
+                "en": "Society for Mathematical Psychology"
+            },
+            "location": {
+                "ja": "Montreal, Quebec, Canada",
+                "en": "Montreal, Quebec, Canada"
+            },
+            "is_international_presentation": true,
+            "rm:is_open_access": false,
+            "see_also": [
+                {
+                    "is_downloadable": false,
+                    "label": "url",
+                    "@id": "http://mathpsych.org/conferences/2019/wp-content/uploads/2019/07/booklet2019.pdf"
+                }
+            ]
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/12223261",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "12223261",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2019-07-26T03:04:29Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2019-07-26T03:19:06Z",
+            "presentation_title": {
+                "ja": "Spatiotemporal organization of systems-level effects of tES techniques applied to visual cortex during visual task",
+                "en": "Spatiotemporal organization of systems-level effects of tES techniques applied to visual cortex during visual task"
+            },
+            "presenters": {
+                "ja": [
+                    {
+                        "name": "Nomura, K"
+                    },
+                    {
+                        "name": "Shima, S"
+                    },
+                    {
+                        "name": "Visscher, K.M"
+                    },
+                    {
+                        "name": "Seitz, A"
+                    },
+                    {
+                        "name": "Yotsumoto, Y"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Nomura, K"
+                    },
+                    {
+                        "name": "Shima, S"
+                    },
+                    {
+                        "name": "Visscher, K.M"
+                    },
+                    {
+                        "name": "Seitz, A"
+                    },
+                    {
+                        "name": "Yotsumoto, Y"
+                    }
+                ]
+            },
+            "presenters_text": {
+                "ja": "Nomura, K., Shima, S., Visscher, K.M., Seitz, A., & Yotsumoto, Y.",
+                "en": "Nomura, K., Shima, S., Visscher, K.M., Seitz, A., & Yotsumoto, Y."
+            },
+            "event": {
+                "ja": "第2回ヒト脳イメージング研究会",
+                "en": "Japanese Human Brain Imaging Meeting 2018"
+            },
+            "publication_date": "2018-09-08",
+            "invited": false,
+            "languages": [
+                "eng"
+            ],
+            "presentation_type": "poster_presentation",
+            "promoter": {
+                "ja": "ヒト脳イメージング研究会",
+                "en": "Japanese Human Brain Imaging Meeting"
+            },
+            "location": {
+                "ja": "東京",
+                "en": "Tokyo, Japan"
+            },
+            "is_international_presentation": false,
+            "rm:is_open_access": false
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/18059162",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "18059162",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2019-11-25T00:51:10Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2019-11-25T00:51:10Z",
+            "presentation_title": {
+                "ja": "Neural and behavioral modulations induced by transcranial electrical stimulations to the occipital cortex: Do they really modulate neural activities?",
+                "en": "Neural and Behavioral Modulations Induced by Transcranial Electrical Stimulations to the Occipital Cortex: Do They Really Modulate Neural Activities?"
+            },
+            "presenters": {
+                "ja": [
+                    {
+                        "name": "Yotsumoto, Y"
+                    },
+                    {
+                        "name": "Fan, Z"
+                    },
+                    {
+                        "name": "Katsui, S"
+                    },
+                    {
+                        "name": "Nomura, K"
+                    },
+                    {
+                        "name": "Shima, S"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Yotsumoto, Y"
+                    },
+                    {
+                        "name": "Fan, Z"
+                    },
+                    {
+                        "name": "Katsui, S"
+                    },
+                    {
+                        "name": "Nomura, K"
+                    },
+                    {
+                        "name": "Shima, S"
+                    }
+                ]
+            },
+            "presenters_text": {
+                "ja": "Yotsumoto, Y., Fan, Z., Katsui, S., Nomura, K., & Shima, S.",
+                "en": "Yotsumoto, Y., Fan, Z., Katsui, S., Nomura, K., & Shima, S."
+            },
+            "event": {
+                "ja": "41st European Conference on Visual Perception (ECVP)",
+                "en": "41st European Conference on Visual Perception (ECVP)"
+            },
+            "publication_date": "2018-08-28",
+            "invited": false,
+            "languages": [
+                "eng"
+            ],
+            "presentation_type": "poster_presentation",
+            "location": {
+                "ja": "Trieste, Italy",
+                "en": "Trieste, Italy"
+            },
+            "is_international_presentation": true,
+            "rm:is_open_access": false,
+            "see_also": [
+                {
+                    "is_downloadable": false,
+                    "label": "url",
+                    "@id": "https://journals.sagepub.com/doi/pdf/10.1177/0301006618824879"
+                }
+            ]
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/12223262",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "12223262",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2019-07-26T03:06:26Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2019-07-26T03:19:23Z",
+            "presentation_title": {
+                "ja": "Effects of transcranial electric stimulation to early visual areas on regional BOLD fMRI activity during visual task",
+                "en": "Effects of transcranial electric stimulation to early visual areas on regional BOLD fMRI activity during visual task"
+            },
+            "presenters": {
+                "ja": [
+                    {
+                        "name": "Nomura, K"
+                    },
+                    {
+                        "name": "Shima, S"
+                    },
+                    {
+                        "name": "Visscher, K.M"
+                    },
+                    {
+                        "name": "Seitz, A"
+                    },
+                    {
+                        "name": "Yotsumoto, Y"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Nomura, K"
+                    },
+                    {
+                        "name": "Shima, S"
+                    },
+                    {
+                        "name": "Visscher, K.M"
+                    },
+                    {
+                        "name": "Seitz, A"
+                    },
+                    {
+                        "name": "Yotsumoto, Y"
+                    }
+                ]
+            },
+            "presenters_text": {
+                "ja": "Nomura, K., Shima, S., Visscher, K.M., Seitz, A., & Yotsumoto, Y.",
+                "en": "Nomura, K., Shima, S., Visscher, K.M., Seitz, A., & Yotsumoto, Y."
+            },
+            "event": {
+                "ja": "Vision Sciences Society 18th annual meeting",
+                "en": "Vision Sciences Society 18th annual meeting"
+            },
+            "publication_date": "2018-05-19",
+            "invited": false,
+            "languages": [
+                "eng"
+            ],
+            "presentation_type": "poster_presentation",
+            "promoter": {
+                "ja": "Vision Sciences Society",
+                "en": "Vision Sciences Society"
+            },
+            "location": {
+                "ja": "St. Pete Beach, Florida, USA",
+                "en": "St. Pete Beach, Florida, USA."
+            },
+            "is_international_presentation": true,
+            "rm:is_open_access": false,
+            "see_also": [
+                {
+                    "is_downloadable": false,
+                    "label": "url",
+                    "@id": "https://jov.arvojournals.org/article.aspx?articleid=2699243"
+                }
+            ]
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/12223260",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "12223260",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2019-07-26T03:00:18Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2019-07-26T03:19:38Z",
+            "presentation_title": {
+                "ja": "Comparison of effects of different transcranial electric stimulations applied to visual cortex",
+                "en": "Comparison of effects of different transcranial electric stimulations applied to visual cortex"
+            },
+            "presenters": {
+                "ja": [
+                    {
+                        "name": "Nomura, K"
+                    },
+                    {
+                        "name": "Shima, S"
+                    },
+                    {
+                        "name": "Visscher, K.M"
+                    },
+                    {
+                        "name": "Seitz, A"
+                    },
+                    {
+                        "name": "Yotsumoto, Y"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Nomura, K"
+                    },
+                    {
+                        "name": "Shima, S"
+                    },
+                    {
+                        "name": "Visscher, K.M"
+                    },
+                    {
+                        "name": "Seitz, A"
+                    },
+                    {
+                        "name": "Yotsumoto, Y"
+                    }
+                ]
+            },
+            "presenters_text": {
+                "ja": "Nomura, K., Shima, S., Visscher, K.M., Seitz, A., & Yotsumoto, Y.",
+                "en": "Nomura, K., Shima, S., Visscher, K.M., Seitz, A., & Yotsumoto, Y."
+            },
+            "event": {
+                "ja": "The 4th CiNet Conference: Neural oscillation and functional connectivity: from anatomy to perception",
+                "en": "The 4th CiNet Conference: Neural oscillation and functional connectivity: from anatomy to perception"
+            },
+            "publication_date": "2018-02-27",
+            "invited": false,
+            "languages": [
+                "eng"
+            ],
+            "presentation_type": "poster_presentation",
+            "promoter": {
+                "ja": "The Center for Information and Neural Networks (CiNet)",
+                "en": "The Center for Information and Neural Networks (CiNet)"
+            },
+            "location": {
+                "ja": "Osaka, Japan",
+                "en": "Osaka, Japan"
+            },
+            "is_international_presentation": true,
+            "rm:is_open_access": false
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/12223258",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "12223258",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2019-07-26T02:57:26Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2019-07-26T03:12:24Z",
+            "presentation_title": {
+                "ja": "視覚野への経頭蓋電気刺激が視覚課題遂行中のBOLD信号に及ぼす効果",
+                "en": "Effects of transcranial electric stimulation to visual areas on BOLD fMRI activity during visual task"
+            },
+            "presenters": {
+                "ja": [
+                    {
+                        "name": "野村圭史"
+                    },
+                    {
+                        "name": "島周平"
+                    },
+                    {
+                        "name": "Visscher, K. M"
+                    },
+                    {
+                        "name": "Seitz, A"
+                    },
+                    {
+                        "name": "四本裕子"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Nomura, K"
+                    },
+                    {
+                        "name": "Shima, S"
+                    },
+                    {
+                        "name": "Visscher, K.M"
+                    },
+                    {
+                        "name": "Seitz, A"
+                    },
+                    {
+                        "name": "Yotsumoto, Y"
+                    }
+                ]
+            },
+            "presenters_text": {
+                "ja": "野村圭史, 島周平, Visscher, K. M., Seitz, A., & 四本裕子.",
+                "en": "Nomura, K., Shima, S., Visscher, K.M., Seitz, A., & Yotsumoto, Y."
+            },
+            "event": {
+                "ja": "日本視覚学会2018年冬季大会",
+                "en": "Vision Society of Japan 2018 Winter Meeting"
+            },
+            "publication_date": "2018-01-18",
+            "invited": false,
+            "languages": [
+                "jpn"
+            ],
+            "presentation_type": "poster_presentation",
+            "promoter": {
+                "ja": "日本視覚学会",
+                "en": "Vision Society of Japan"
+            },
+            "location": {
+                "ja": "東京",
+                "en": "Tokyo, Japan"
+            },
+            "is_international_presentation": false,
+            "rm:is_open_access": false,
+            "see_also": [
+                {
+                    "is_downloadable": false,
+                    "label": "url",
+                    "@id": "http://www.vision.riec.tohoku.ac.jp/VSJ2018/VSJ2018/toppu_files/abst_final.pdf"
+                }
+            ]
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/12223245",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "12223245",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2019-07-26T02:33:53Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2019-07-26T03:13:42Z",
+            "presentation_title": {
+                "ja": "Evidence against increased temporal resolution induced by images that give impression of danger",
+                "en": "Evidence against increased temporal resolution induced by images that give impression of danger"
+            },
+            "presenters": {
+                "ja": [
+                    {
+                        "name": "Nomura, K"
+                    },
+                    {
+                        "name": "Yotsumoto, Y"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Nomura, K"
+                    },
+                    {
+                        "name": "Yotsumoto, Y"
+                    }
+                ]
+            },
+            "presenters_text": {
+                "ja": "Nomura, K. & Yotsumoto, Y.",
+                "en": "Nomura, K. & Yotsumoto, Y."
+            },
+            "event": {
+                "ja": "1st Annual Conference of the Timing Research Forum",
+                "en": "1st Annual Conference of the Timing Research Forum"
+            },
+            "publication_date": "2017-10-23",
+            "invited": false,
+            "languages": [
+                "eng"
+            ],
+            "presentation_type": "poster_presentation",
+            "promoter": {
+                "ja": "Timing Research Forum",
+                "en": "Timing Research Forum"
+            },
+            "location": {
+                "ja": "Strasbourg, France",
+                "en": "Strasbourg, France"
+            },
+            "is_international_presentation": true,
+            "rm:is_open_access": false,
+            "see_also": [
+                {
+                    "is_downloadable": false,
+                    "label": "url",
+                    "@id": "https://trf-strasbourg.sciencesconf.org/data/pages/ProceedingsTRF2017.pdf"
+                }
+            ]
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/12223250",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "12223250",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2019-07-26T02:51:41Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2019-07-26T02:51:41Z",
+            "presentation_title": {
+                "ja": "Increased temporal resolution when viewing affective pictures is due to bias in color saturation",
+                "en": "Increased temporal resolution when viewing affective pictures is due to bias in color saturation"
+            },
+            "presenters": {
+                "ja": [
+                    {
+                        "name": "Nomura, K"
+                    },
+                    {
+                        "name": "Yotsumoto, Y"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Nomura, K"
+                    },
+                    {
+                        "name": "Yotsumoto, Y"
+                    }
+                ]
+            },
+            "presenters_text": {
+                "ja": "Nomura, K. & Yotsumoto, Y.",
+                "en": "Nomura, K. & Yotsumoto, Y."
+            },
+            "event": {
+                "ja": "東京大学こころの多様性と適応の統合的研究機構(UTIDAHM)平成29年度公開シンポジウム",
+                "en": "UTIDAHM Symposium"
+            },
+            "publication_date": "2017-10-14",
+            "invited": false,
+            "languages": [
+                "eng"
+            ],
+            "presentation_type": "poster_presentation",
+            "promoter": {
+                "ja": "東京大学こころの多様性と適応の統合的研究機構",
+                "en": "UTokyo Institute for Diversity and Adaptation of Human Mind: UTIDAHM"
+            },
+            "location": {
+                "ja": "東京",
+                "en": "Tokyo, Japan"
+            },
+            "is_international_presentation": false,
+            "rm:is_open_access": false
+        },
+        {
+            "@id": "https://api.researchmap.jp/knomura/presentations/12223243",
+            "@type": "presentations",
+            "@reverse": "https://api.researchmap.jp/knomura/presentations",
+            "rm:id": "12223243",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2019-07-26T02:30:01Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2019-07-26T03:20:44Z",
+            "presentation_title": {
+                "ja": "Basic image features account for increased temporal resolution induced by affective pictures",
+                "en": "Basic image features account for increased temporal resolution induced by affective pictures"
+            },
+            "presenters": {
+                "ja": [
+                    {
+                        "name": "Nomura, K"
+                    },
+                    {
+                        "name": "Yotsumoto, Y"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Nomura, K"
+                    },
+                    {
+                        "name": "Yotsumoto, Y"
+                    }
+                ]
+            },
+            "presenters_text": {
+                "ja": "Nomura, K. & Yotsumoto, Y.",
+                "en": "Nomura, K. & Yotsumoto, Y."
+            },
+            "event": {
+                "ja": "International Symposium on the Science of Mental Time",
+                "en": "International Symposium on the Science of Mental Time"
+            },
+            "publication_date": "2017-09-12",
+            "invited": false,
+            "languages": [
+                "eng"
+            ],
+            "presentation_type": "poster_presentation",
+            "promoter": {
+                "ja": "The Science of Mental Time",
+                "en": "The Science of Mental Time"
+            },
+            "location": {
+                "ja": "Nara, Japan",
+                "en": "Nara, Japan"
+            },
+            "is_international_presentation": true,
+            "rm:is_open_access": false
+        }
+    ]
+}

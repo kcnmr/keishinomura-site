@@ -1,0 +1,154 @@
+{
+    "@context": "https://api.researchmap.jp/researcher.jsonld",
+    "@id": "https://api.researchmap.jp/knomura/books_etc?format=json&limit=100&start=1",
+    "@type": "books_etc",
+    "@reverse": "https://api.researchmap.jp/knomura",
+    "total_items": 1,
+    "items": [
+        {
+            "@id": "https://api.researchmap.jp/knomura/books_etc/51566910",
+            "@type": "books_etc",
+            "@reverse": "https://api.researchmap.jp/knomura/books_etc",
+            "rm:id": "51566910",
+            "rm:user_id": "B000354853",
+            "display": "disclosed",
+            "major_achievement": false,
+            "rm:creator_id": "B000354853",
+            "rm:creator_type": "myself",
+            "rm:created": "2025-10-31T00:39:49Z",
+            "rm:modifier_id": "B000354853",
+            "rm:modifier_type": "myself",
+            "rm:modified": "2025-10-31T00:39:49Z",
+            "book_title": {
+                "ja": "欠測データの統計解析",
+                "en": "Statistical Analysis with Missing Data"
+            },
+            "book_owner_role": "joint_translation",
+            "authors": {
+                "ja": [
+                    {
+                        "name": "繁桝算男"
+                    },
+                    {
+                        "name": "板宮拓巳"
+                    },
+                    {
+                        "name": "大塚拓"
+                    },
+                    {
+                        "name": "岡知樹"
+                    },
+                    {
+                        "name": "岡元紀"
+                    },
+                    {
+                        "name": "勝井将五"
+                    },
+                    {
+                        "name": "木戸照明"
+                    },
+                    {
+                        "name": "島津奈留"
+                    },
+                    {
+                        "name": "杉山翔吾"
+                    },
+                    {
+                        "name": "丹亮人"
+                    },
+                    {
+                        "name": "野村圭史"
+                    },
+                    {
+                        "name": "福島健太郎"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Kazuo Shigemasu"
+                    },
+                    {
+                        "name": "Takumi Itamiya"
+                    },
+                    {
+                        "name": "Taku Otsuka"
+                    },
+                    {
+                        "name": "Haruki Oka"
+                    },
+                    {
+                        "name": "Motonori Oka"
+                    },
+                    {
+                        "name": "Shogo Katsui"
+                    },
+                    {
+                        "name": "Teruaki Kido"
+                    },
+                    {
+                        "name": "Naru Shimadzu"
+                    },
+                    {
+                        "name": "Shogo Sugiyama"
+                    },
+                    {
+                        "name": "Yoshito Tan"
+                    },
+                    {
+                        "name": "Keishi Nomura"
+                    },
+                    {
+                        "name": "Kentaro Fukushima"
+                    }
+                ]
+            },
+            "originators": {
+                "ja": [
+                    {
+                        "name": "R. J. A. リトル"
+                    },
+                    {
+                        "name": "D. B. ルービン"
+                    }
+                ],
+                "en": [
+                    {
+                        "name": "Roderick J. A. Little"
+                    },
+                    {
+                        "name": "Donald B. Rubin"
+                    }
+                ]
+            },
+            "book_owner_range": {
+                "ja": "2章",
+                "en": "Chapter 2"
+            },
+            "publisher": {
+                "ja": "朝倉書店",
+                "en": "Asakura Publishing Company, Ltd."
+            },
+            "publication_date": "2025-11-12",
+            "total_page": "512",
+            "rep_page": "pp.33–52",
+            "languages": [
+                "jpn"
+            ],
+            "referee": false,
+            "book_type": "scholarly_book",
+            "is_international_collaboration": false,
+            "identifiers": {
+                "isbn": [
+                    "9784254123173"
+                ]
+            },
+            "see_also": [
+                {
+                    "is_downloadable": false,
+                    "@id": "https://www.asakura.co.jp/detail.php?book_code=12317&srsltid=AfmBOopwMFmlI36e_vOeAsWwoanP3KAxcbH0Sn9JFiGUrhb41d6c_fJR",
+                    "label": "url"
+                }
+            ]
+        }
+    ]
+}
