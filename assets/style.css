@@ -1,15 +1,16 @@
-:root{--navy:#004673;--ink:#102334;--mute:#465868;--pale:#AEC0D0;--ground:#EDF1F4;--accent:#EBCF00}
+:root{color-scheme:light dark;--navy:#004673;--ink:#102334;--mute:#465868;--pale:#AEC0D0;--ground:#EDF1F4;--surface:#fff;--accent:#EBCF00;--on-navy:#fff;--on-accent:#102334}
+@media screen and (prefers-color-scheme:dark){:root{--navy:#9CC8E8;--ink:#E6ECF1;--mute:#9FB1C0;--pale:#2C4356;--ground:#0A151E;--surface:#102334;--on-navy:#102334}.who img{filter:brightness(.92)}}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--ground);color:var(--ink);font-family:'Noto Sans JP',sans-serif;line-height:1.7}
-a{color:var(--navy);text-decoration:none}
-a:hover{color:var(--ink);text-decoration:underline}
+a{color:var(--navy);text-decoration:underline;text-decoration-color:transparent;text-decoration-thickness:1px;text-underline-offset:.24em;transition:color .15s ease,background-color .15s ease,border-color .15s ease,text-decoration-color .15s ease}
+a:hover{color:var(--ink);text-decoration-color:currentColor}
 a:focus-visible{outline:2px solid var(--navy);outline-offset:3px}
 .cap{font-family:'Montserrat',sans-serif;text-transform:uppercase}
 .num{font-family:'Barlow Condensed',sans-serif;font-weight:600}
 .shell{max-width:1160px;margin:0 auto;padding:40px 24px 56px;display:flex;flex-wrap:wrap;align-items:flex-start;gap:24px}
-main{flex:999 1 600px;min-width:0;background:#fff;padding:clamp(28px,5vw,64px);display:flex;flex-direction:column;gap:64px}
-aside{flex:1 1 200px;background:#fff;padding:28px 28px 24px;display:flex;flex-direction:column;gap:20px}
+main{flex:999 1 600px;min-width:0;background:var(--surface);padding:clamp(28px,5vw,64px);display:flex;flex-direction:column;gap:64px}
+aside{flex:1 1 200px;background:var(--surface);padding:28px 28px 24px;display:flex;flex-direction:column;gap:20px}
 h1{margin:0;font-family:'Montserrat',sans-serif;text-transform:uppercase;font-size:clamp(34px,5.6vw,60px);font-weight:300;letter-spacing:.06em;line-height:1.1;color:var(--navy)}
 .rule{margin-top:16px;height:4px;background:var(--navy)}
 .who{margin-top:40px;display:flex;flex-wrap:wrap;align-items:flex-start;gap:28px 40px}
@@ -27,8 +28,10 @@ h1{margin:0;font-family:'Montserrat',sans-serif;text-transform:uppercase;font-si
 a.pill{padding:9px 16px 10px}
 .buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
 .btn{padding:12px 26px;border:1px solid var(--navy);font-size:14px;font-weight:700;letter-spacing:.08em}
-.btn.solid{background:var(--navy);color:#fff}
-section{display:flex;flex-direction:column;gap:8px}
+.btn.solid{background:var(--navy);color:var(--on-navy)}
+a.pill:hover,.btn:hover{background:var(--navy);color:var(--on-navy);text-decoration-color:transparent}
+.btn.solid:hover{background:var(--ink);border-color:var(--ink)}
+section{display:flex;flex-direction:column;gap:8px;scroll-margin-top:24px}
 .sec{display:flex;align-items:center;gap:14px}
 .sec::before{content:"";width:10px;height:10px;background:var(--accent);flex-shrink:0}
 .sec h2{margin:0;display:flex;align-items:baseline;gap:14px;color:var(--navy)}
@@ -54,8 +57,8 @@ section{display:flex;flex-direction:column;gap:8px}
 .item .meta b{color:var(--ink);font-weight:700}
 .badges{display:flex;flex-wrap:wrap;gap:6px}
 .badge{padding:1px 8px 2px;border:1px solid var(--navy);color:var(--navy);font-size:12px;font-weight:500;letter-spacing:.08em}
-.badge.lead{background:var(--navy);color:#fff;font-weight:700}
-.badge.award{background:var(--accent);border-color:var(--accent);color:var(--ink);font-weight:700}
+.badge.lead{background:var(--navy);color:var(--on-navy);font-weight:700}
+.badge.award{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-weight:700}
 .more{align-self:flex-start;padding:12px 0;font-size:14px;font-weight:700;letter-spacing:.06em}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px 40px;padding-top:16px}
 .grid h3{margin:0;font-size:15px;font-weight:700;line-height:1.6}
@@ -76,5 +79,5 @@ aside .sep{height:1px;background:var(--pale)}
 aside .links{display:flex;flex-direction:column;font-size:13px}
 aside .links a{padding:10px 0}
 aside .copy{font-size:12px;color:var(--mute)}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{body{background:#fff}aside{display:none}.shell{padding:0}main{padding:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}a{transition:none}}
+@media print{:root{color-scheme:light}body{background:#fff}aside{display:none}.shell{padding:0}main{padding:0}}
