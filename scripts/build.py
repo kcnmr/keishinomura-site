@@ -137,7 +137,8 @@ def fetch_category(permalink, name):
     items, start, total = [], 1, None
     while total is None or len(items) < total:
         url = f"{API}/{permalink}/{name}?format=json&limit=100&start={start}"
-        req = urllib.request.Request(url, headers={"Accept": "application/json"})
+        req = urllib.request.Request(url, headers={"Accept": "application/json",
+                     "User-Agent": "keishinomura.com site builder (+https://www.keishinomura.com/)"})
         with urllib.request.urlopen(req, timeout=30) as res:
             page = json.load(res)
         got = page.get("items", [])
