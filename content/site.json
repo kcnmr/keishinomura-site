@@ -23,7 +23,7 @@
     }
   ],
   "degree_and_fields": "修士（学術）　／　測定論・計量社会科学・情報学",
-  "intro": "人間諸科学で用いられる数理モデルを対象に，その構造と使用様態を記述・分類する研究を行っています。図書館学における分類と目録の考え方と，情報学における形式化の方法を足場にしています。",
+  "intro": "項目反応理論をはじめ，人間諸科学で用いられる数理モデルの形式的構造と使用様態を記述する研究を行っています。知識と知識媒体を，体系性・固有性・歴史性をもつ社会的実在としていかに扱うか。この図書館学的な問いに，一般性と可操作性を保った形式化という情報学的方法で取り組んでいます。",
   "keywords": [
     "オントロジー",
     "多変量解析",
@@ -133,7 +133,7 @@
       }
     ],
     "degree_and_fields": "Master of Arts and Sciences　/　Measurement theory, Quantitative social science, Informatics",
-    "intro": "I study the mathematical models used across the human sciences, describing and classifying their structure and usage modes. My work draws on classification and cataloguing in library science, and on formalization in informatics.",
+    "intro": "I study the formal structure and modes of use of mathematical models in the human sciences, with item response theory as a central case. How can knowledge and its media be treated as social entities that have systematicity, uniqueness, and historicity? I take up this question from library science with the methods of informatics: formalization that preserves generality and operability.",
     "keywords": [
       "Ontology",
       "Multivariate analysis",
@@ -144,20 +144,26 @@
       "Statistical modeling",
       "Library and information science"
     ],
-    "research": [
-      {
-        "title": "Formal structure and usage modes of mathematical models",
-        "text": "Describing the families of mathematical models used in the human sciences under a controlled vocabulary."
-      },
-      {
-        "title": "Analysis and use of research databases",
-        "text": "Analyzing and making use of openly available research data, including longitudinal behavioral databases."
-      },
-      {
-        "title": "Analytical techniques for communication research",
-        "text": "Developing techniques such as response-style removal, comparative scales, and latent semantic scaling."
-      }
-    ],
+      "research": [
+    {
+      "title": "数理モデルの形式的構造と使用様態",
+      "en": "Formal structure and usage modes of mathematical models",
+      "text": "同じ数式のモデルが，分野や目的によって異なる意味で使われることがある。項目反応理論を例に，個体を測る用法と項目・刺激を測る用法という二つの系譜を整理し，両者の形式的な双対性とその含意を論じた。意思決定モデル群についても，モデル間の関係を可視化するオントロジーの構築を進めている。",
+      "related": ["55571805", "36538438"]
+    },
+    {
+      "title": "研究データベースの分析と活用",
+      "en": "Analysis and use of research databases",
+      "text": "公開された研究データベースを，再分析と新たな資源づくりの両面から扱う。外出規制下の行動を追跡した国際縦断データベースBlursdayを用いて，社会的孤立と運動タイミングの関係を分析した。また，パーソナリティ特性語の社会的望ましさを収録した認知データベースを共同で開発した。",
+      "related": ["42793249", "49976081"]
+    },
+    {
+      "title": "コミュニケーション研究を支える分析技法",
+      "en": "Analytical techniques for communication research",
+      "text": "質問紙やテキストから，人の評価や感情を歪みを抑えて取り出すための技法を開発する。評定に混じる回答の癖（回答スタイル）を取り除く項目反応モデルは，日米の特許の基礎となった。現在は，社会的望ましさバイアスに頑健な比較型尺度の構築法と，単語埋め込みを用いた潜在意味スケーリングに取り組んでいる。",
+      "related": ["24504705", "51076648"]
+    }
+  ],
     "featured_notes": {
       "49976081": "Outstanding Paper Award (Early Career), Japan Society of Personality Psychology",
       "24504705": "Basis of the Japanese and US patents"
