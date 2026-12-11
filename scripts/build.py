@@ -62,6 +62,7 @@ TEXT = {
         "nav": ["プロフィール", "研究", "業績一覧", "担当授業", "お知らせ"],
         "cv": "教育研究業績書（PDF）", "other_lang": "English",
         "research": "研究", "featured": "主な業績", "teaching": "担当授業", "news": "お知らせ",
+        "related": "関連業績",
         "all_pubs": "すべての業績を見る　→", "pubs_title": "業績一覧",
         "pubs_note": "この一覧は {rm} から自動で取得しています。　最終取得日：{date}",
         "pubs_desc": "{name}の業績一覧。researchmap から自動で取得しています。",
@@ -76,6 +77,7 @@ TEXT = {
         "nav": ["Profile", "Research", "Publications", "Teaching", "News"],
         "cv": "CV (PDF, in Japanese)", "other_lang": "日本語",
         "research": "", "featured": "Selected", "teaching": "", "news": "",
+        "related": "Related work",
         "all_pubs": "All publications　→", "pubs_title": "Publications",
         "pubs_note": "This list is generated automatically from {rm}.　Last retrieved: {date}",
         "pubs_desc": "Publications of {name}, generated automatically from researchmap.",
@@ -439,10 +441,36 @@ def build_index(site, data):
     buttons = f'<a class="btn solid" href="{cv}">{t("cv")}</a>' if cv else ""
     buttons += f'<a class="btn" href="{rm}">researchmap</a>'
 
+    by_id = {}
+    for name, _, _ in CATEGORIES:
+        for it in data[name]["items"]:
+            if is_public(it):
+                by_id[str(it.get("rm:id"))] = it
+
+    def related(i, a):
+        """柱ごとの関連業績。site.json の research[].related に researchmap の ID を並べる。"""
+        ids = a.get("related") or site["research"][i - 1].get("related", [])
+        rows = []
+        for rm_id in ids:
+            it = by_id.get(str(rm_id))
+            if not it:
+                continue
+            title = esc(pick(first(it, TITLE_KEYS)))
+            url = link_of(it)
+            if url:
+                title = f'<a href="{url}">{title}</a>'
+            rows.append(f'<li><span class="t">{title}</span>'
+                        f'<span class="v">{venue(it)}</span></li>')
+        if not rows:
+            return ""
+        return (f'<div class="related"><div class="label">{t("related")}</div>'
+                f'<ul>{"".join(rows)}</ul></div>')
+
     def area(i, a):
         en = f'<div class="en cap">{esc(a["en"])}</div>' if a.get("en") else ""
         return (f'<div class="area"><div class="num">{i:02d}</div><div>'
-                f'<h3>{esc(a["title"])}</h3>{en}<p>{esc(a["text"])}</p></div></div>')
+                f'<h3>{esc(a["title"])}</h3>{en}<p>{esc(a["text"])}</p>'
+                f'{related(i, a)}</div></div>')
     areas = "".join(area(i, a) for i, a in enumerate(loc["research"], 1))
 
     notes = loc.get("featured_notes") or site["featured"].get("notes", {})
