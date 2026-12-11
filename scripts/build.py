@@ -368,6 +368,8 @@ def page(title, body, aside, description, filename):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{esc(FONTS)}">
 <link rel="stylesheet" href="{root()}assets/style.css">
+<link rel="icon" type="image/png" href="{root()}assets/favicon.png">
+<link rel="apple-touch-icon" href="{root()}assets/apple-touch-icon.png">
 </head>
 <body>
 <div class="shell">
@@ -567,6 +569,7 @@ def not_found_page(site):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{esc(FONTS)}">
 <link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
 </head>
 <body>
 <div class="shell">
