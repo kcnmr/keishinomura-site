@@ -22,8 +22,8 @@
       "role": "客員研究員"
     }
   ],
-  "degree_and_fields": "修士（学術）　／　知能情報学・統計科学・図書館情報学",
-  "intro": "人間諸科学で用いられる数理モデルを対象に，その構造と応用の様態を記述・分類する研究を行っています。図書館情報学における分類と目録の考え方と，情報学における形式化の方法を足場にしています。",
+  "degree_and_fields": "修士（学術）　／　測定論・計量社会科学・情報学",
+  "intro": "人間諸科学で用いられる数理モデルを対象に，その構造と使用様態を記述・分類する研究を行っています。図書館学における分類と目録の考え方と，情報学における形式化の方法を足場にしています。",
   "keywords": [
     "オントロジー",
     "多変量解析",
@@ -132,8 +132,8 @@
         "role": "Visiting Researcher"
       }
     ],
-    "degree_and_fields": "Master of Arts and Sciences　/　Informatics, Statistical science, Library and information science",
-    "intro": "I study the mathematical models used across the human sciences, describing and classifying their structure and modes of application. My work draws on classification and cataloguing in library and information science, and on formalization in informatics.",
+    "degree_and_fields": "Master of Arts and Sciences　/　Measurement theory, Quantitative social science, Informatics",
+    "intro": "I study the mathematical models used across the human sciences, describing and classifying their structure and usage modes. My work draws on classification and cataloguing in library science, and on formalization in informatics.",
     "keywords": [
       "Ontology",
       "Multivariate analysis",
