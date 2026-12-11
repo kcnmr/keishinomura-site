@@ -39,20 +39,14 @@
     {
       "title": "数理モデルの形式的構造と使用様態",
       "en": "Formal structure and usage modes of mathematical models",
-      "text": "同じ数式のモデルが，分野や目的によって異なる意味で使われることがある。項目反応理論を例に，個体を測る用法と項目・刺激を測る用法という二つの系譜を整理し，両者の形式的な双対性とその含意を論じた。意思決定モデル群についても，モデル間の関係を可視化するオントロジーの構築を進めている。",
-      "related": ["55571805", "36538438"]
+      "text": "同一の形式的構造は各分野に固有の概念体系と結びつき，しばしば異なる名と解釈のもとに使用される。項目反応理論を例に，項目を測定対象とする使用様態と個体を測定対象とする使用様態という二つの系譜を整理し，その含意を論じた。意思決定モデル群についても，モデル同士が互いの予測をどこまで模倣できるかの非対称性を，埋め込みとして可視化する手法の開発を進めている。",
+      "related": ["55571805", "39213661", "36538438"]
     },
     {
-      "title": "研究データベースの分析と活用",
-      "en": "Analysis and use of research databases",
-      "text": "公開された研究データベースを，再分析と新たな資源づくりの両面から扱う。外出規制下の行動を追跡した国際縦断データベースBlursdayを用いて，社会的孤立と運動タイミングの関係を分析した。また，パーソナリティ特性語の社会的望ましさを収録した認知データベースを共同で開発した。",
-      "related": ["42793249", "49976081"]
-    },
-    {
-      "title": "コミュニケーション研究を支える分析技法",
-      "en": "Analytical techniques for communication research",
-      "text": "質問紙やテキストから，人の評価や感情を歪みを抑えて取り出すための技法を開発する。評定に混じる回答の癖（回答スタイル）を取り除く項目反応モデルは，日米の特許の基礎となった。現在は，社会的望ましさバイアスに頑健な比較型尺度の構築法と，単語埋め込みを用いた潜在意味スケーリングに取り組んでいる。",
-      "related": ["24504705", "51076648"]
+      "title": "コミュニケーション研究を支援する知識資源・測定基盤の整備と利活用",
+      "en": "Knowledge resources and measurement infrastructure for communication research",
+      "text": "コミュニケーション研究における計測の解像度を上げるための共同研究に，知識組織化研究者・統計家として参加している。反応過程の個人差を考慮しつつ研究用画像データベースに基準評定値を付与する測定手法，社会的望ましさバイアスの統制に利用可能なパーソナリティ特性語データベース，評定に混じる回答の癖（回答スタイル）を除去する項目反応モデル（日米で特許取得済）を共同で開発した。",
+      "related": ["43215793", "49976081", "24504705"]
     }
   ],
   "featured": {
@@ -135,7 +129,7 @@
         "role": "Visiting Researcher"
       }
     ],
-    "degree_and_fields": "Master of Arts and Sciences　/　Knowledgen organization, Measurement theory, Quantitative social science, Informatics",
+    "degree_and_fields": "Master of Arts and Sciences　/　Knowledge organization, Measurement theory, Quantitative social science, Informatics",
     "intro": "I study the formal structure and modes of use of mathematical models in the human sciences, with item response theory as a central case. How can knowledge and its media be treated as social entities that have systematicity, uniqueness, and historicity? I take up this question from library science with the methods of informatics: formalization that preserves generality and operability.",
     "keywords": [
       "Ontology",
@@ -147,26 +141,16 @@
       "Statistical modeling",
       "Library and information science"
     ],
-      "research": [
-    {
-      "title": "数理モデルの形式的構造と使用様態",
-      "en": "Formal structure and usage modes of mathematical models",
-      "text": "同じ数式のモデルが，分野や目的によって異なる意味で使われることがある。項目反応理論を例に，個体を測る用法と項目・刺激を測る用法という二つの系譜を整理し，両者の形式的な双対性とその含意を論じた。意思決定モデル群についても，モデル間の関係を可視化するオントロジーの構築を進めている。",
-      "related": ["55571805", "36538438"]
-    },
-    {
-      "title": "研究データベースの分析と活用",
-      "en": "Analysis and use of research databases",
-      "text": "公開された研究データベースを，再分析と新たな資源づくりの両面から扱う。外出規制下の行動を追跡した国際縦断データベースBlursdayを用いて，社会的孤立と運動タイミングの関係を分析した。また，パーソナリティ特性語の社会的望ましさを収録した認知データベースを共同で開発した。",
-      "related": ["42793249", "49976081"]
-    },
-    {
-      "title": "コミュニケーション研究を支える分析技法",
-      "en": "Analytical techniques for communication research",
-      "text": "質問紙やテキストから，人の評価や感情を歪みを抑えて取り出すための技法を開発する。評定に混じる回答の癖（回答スタイル）を取り除く項目反応モデルは，日米の特許の基礎となった。現在は，社会的望ましさバイアスに頑健な比較型尺度の構築法と，単語埋め込みを用いた潜在意味スケーリングに取り組んでいる。",
-      "related": ["24504705", "51076648"]
-    }
-  ],
+    "research": [
+      {
+        "title": "Formal structure and usage modes of mathematical models",
+        "text": "The same formal structure is tied to the conceptual system of each field and is often used under different names and interpretations. Taking item response theory as a case, I traced two lineages of use, one that takes items and one that takes persons as the object of measurement, and discussed their implications. For decision models, I am developing a method that visualizes, as an embedding, the asymmetry in how far models can mimic one another's predictions."
+      },
+      {
+        "title": "Knowledge resources and measurement infrastructure for communication research",
+        "text": "I take part in collaborative projects that sharpen the resolution of measurement in communication research, as a researcher in knowledge organization and as a statistician. Jointly developed work includes a method for assigning normative ratings to research image databases while accounting for individual differences in response processes, a database of personality trait words for controlling social desirability bias, and an item response model that removes response styles from ratings (patented in Japan and the United States)."
+      }
+    ],
     "featured_notes": {
       "49976081": "Outstanding Paper Award (Early Career), Japan Society of Personality Psychology",
       "24504705": "Basis of the Japanese and US patents"
