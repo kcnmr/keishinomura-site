@@ -45,8 +45,8 @@
     {
       "title": "コミュニケーション研究を支援する知識資源・測定基盤の整備と利活用",
       "en": "Knowledge resources and measurement infrastructure for communication research",
-      "text": "コミュニケーション研究における計測の解像度を上げるための共同研究に，知識組織化研究者・統計家として参加している。反応過程の個人差を考慮しつつ研究用画像データベースに基準評定値を付与する測定手法，社会的望ましさバイアスの統制に利用可能なパーソナリティ特性語データベース，評定に混じる回答の癖（回答スタイル）を除去する項目反応モデル（日米で特許取得済）を共同で開発した。",
-      "related": ["43215793", "49976081", "24504705"]
+      "text": "コミュニケーション研究における計測の解像度を上げるための共同研究に，知識組織化研究者・統計家として取り組んでいる。自ら主導した研究では，反応過程の個体差を考慮しつつ研究用画像データベースに基準評定値を付与する測定手法を提案した。共同研究では，反応過程の個人差を考慮しつつ研究用画像データベースに基準評定値を付与する測定手法，社会的望ましさバイアスの統制に利用可能なパーソナリティ特性語データベース，評定に混じる回答の癖（回答スタイル）を除去する項目反応モデル（日米で特許取得済），生成AI（GPT-4o）による感情推定と人間の評定との一致の検証に参加している。",
+      "related": ["43215793", "49976081", "24504705", "50440144"]
     }
   ],
   "featured": {
@@ -148,7 +148,7 @@
       },
       {
         "title": "Knowledge resources and measurement infrastructure for communication research",
-        "text": "I take part in collaborative projects that sharpen the resolution of measurement in communication research, as a researcher in knowledge organization and as a statistician. Jointly developed work includes a method for assigning normative ratings to research image databases while accounting for individual differences in response processes, a database of personality trait words for controlling social desirability bias, and an item response model that removes response styles from ratings (patented in Japan and the United States)."
+        "text": "I work on sharpening the resolution of measurement in communication research, as a researcher in knowledge organization and as a statistician. As lead author, I proposed a method for assigning normative ratings to research image databases while accounting for individual differences in response processes. In collaborative projects, I have contributed to a database of personality trait words for controlling social desirability bias, an item response model that removes response styles from ratings (patented in Japan and the United States), and a study testing how well emotion estimates by generative AI (GPT-4o) agree with human ratings."
       }
     ],
     "featured_notes": {
