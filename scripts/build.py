@@ -11,6 +11,7 @@ import argparse
 import hashlib
 import html
 import json
+import re
 import shutil
 import sys
 import time
@@ -118,6 +119,20 @@ def safe_url(url):
     if isinstance(url, str) and url.startswith(("https://", "http://")):
         return esc(url)
     return None
+
+
+LINK = re.compile(r"\[([^\]]+)\]\((https?://[^\s)]+)\)")
+
+
+def linkify(text):
+    """文中の [文字](https://...) をリンクにする。それ以外の部分はエスケープする。"""
+    out, pos = [], 0
+    for m in LINK.finditer(text):
+        out.append(esc(text[pos:m.start()]))
+        out.append(f'<a href="{safe_url(m.group(2))}">{esc(m.group(1))}</a>')
+        pos = m.end()
+    out.append(esc(text[pos:]))
+    return "".join(out)
 
 
 def pick(obj):
@@ -508,7 +523,7 @@ def build_index(site, data):
                     f'<div class="grid">{cells}</div></section>')
     news = "".join(
         f'<div class="news"><div class="date">{esc(n["date"])}</div>'
-        f'<div class="text">{esc(n["text"])}</div></div>' for n in loc["news"])
+        f'<div class="text">{linkify(n["text"])}</div></div>' for n in loc["news"])
 
     if LANG == "ja":
         name_line = (f'<span class="name-ja">{esc(site["name_ja"])}</span>'

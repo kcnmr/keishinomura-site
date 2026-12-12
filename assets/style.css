@@ -110,3 +110,4 @@ aside .copy{font-size:12px;color:var(--mute)}
 .fork .leaf p.or + p{margin-top:2px}
 .fork figcaption{margin-top:10px;font-size:12px;color:var(--mute)}
 @media (max-width:560px){.fork .branches{grid-template-columns:1fr}.fork .branches::before,.fork .root::after{display:none}.fork .root{padding-bottom:6px}}
+.news .text a{text-decoration-color:var(--pale)}
