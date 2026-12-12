@@ -8,6 +8,7 @@
 標準ライブラリだけで動く。外部パッケージは使わない。
 """
 import argparse
+import hashlib
 import html
 import json
 import shutil
@@ -355,6 +356,13 @@ def root():
     return "" if LANG == "ja" else "../"
 
 
+def css_version():
+    """style.css の中身から作る短い印。CSS を変えると印も変わり，
+    ブラウザが古い CSS を使い続けるのを防ぐ。"""
+    data = (ROOT / "assets" / "style.css").read_bytes()
+    return hashlib.sha256(data).hexdigest()[:8]
+
+
 def page(title, body, aside, description, filename):
     ja_url, en_url = f"{root()}{filename}", f"{root()}en/{filename}"
     return f"""<!doctype html>
@@ -369,7 +377,7 @@ def page(title, body, aside, description, filename):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{esc(FONTS)}">
-<link rel="stylesheet" href="{root()}assets/style.css">
+<link rel="stylesheet" href="{root()}assets/style.css?v={css_version()}">
 <link rel="icon" type="image/png" href="{root()}assets/favicon.png">
 <link rel="apple-touch-icon" href="{root()}assets/apple-touch-icon.png">
 </head>
@@ -609,7 +617,7 @@ def not_found_page(site):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{esc(FONTS)}">
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/style.css?v={css_version()}">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 </head>
 <body>
