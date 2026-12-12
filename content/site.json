@@ -107,7 +107,7 @@
     },
     {
       "date": "2026.08",
-      "text": "共著論文が日本パーソナリティ心理学会 奨励論文賞を受賞しました。"
+      "text": "共著論文が日本パーソナリティ心理学会 [奨励論文賞](https://jspp.gr.jp/award-gakkai/)を受賞しました。"
     },
     {
       "date": "2026.03",
@@ -115,7 +115,7 @@
     },
     {
       "date": "2025.11",
-      "text": "共訳書『欠測データの統計解析』（朝倉書店）が刊行されました。"
+      "text": "共訳書『[欠測データの統計解析](https://www.asakura.co.jp/detail.php?book_code=12317)』（朝倉書店）が刊行されました。"
     }
   ],
   "en": {
@@ -164,7 +164,7 @@
       },
       {
         "date": "2026.08",
-        "text": "A co-authored paper received the Outstanding Paper Award (Early Career) from the Japan Society of Personality Psychology."
+        "text": "A co-authored paper received the [Outstanding Paper Award (Early Career)](https://jspp.gr.jp/award-gakkai/) from the Japan Society of Personality Psychology."
       },
       {
         "date": "2026.03",
@@ -172,7 +172,7 @@
       },
       {
         "date": "2025.11",
-        "text": "The Japanese translation of Little and Rubin’s Statistical Analysis with Missing Data was published by Asakura Publishing (co-translator)."
+        "text": "The Japanese translation of Little and Rubin’s [Statistical Analysis with Missing Data](https://www.asakura.co.jp/detail.php?book_code=12317) was published by Asakura Publishing (co-translator)."
       }
     ]
   }
