@@ -466,11 +466,24 @@ def build_index(site, data):
         return (f'<div class="related"><div class="label">{t("related")}</div>'
                 f'<ul>{"".join(rows)}</ul></div>')
 
+    def figure_html(i, a):
+        """柱に添える図。site.json の research[].figure に名前を書くと，
+        content/<名前>.<言語>.html を差し込む（自分で書いたファイルなのでそのまま入れる）。"""
+        shared = site["research"][i - 1] if i <= len(site["research"]) else {}
+        name = a.get("figure") or shared.get("figure") or ""
+        if not name.replace("-", "").isalnum():
+            return ""
+        for lang in (LANG, "ja"):
+            path = ROOT / "content" / f"{name}.{lang}.html"
+            if path.exists():
+                return path.read_text(encoding="utf-8")
+        return ""
+
     def area(i, a):
         en = f'<div class="en cap">{esc(a["en"])}</div>' if a.get("en") else ""
         return (f'<div class="area"><div class="num">{i:02d}</div><div>'
                 f'<h3>{esc(a["title"])}</h3>{en}<p>{esc(a["text"])}</p>'
-                f'{related(i, a)}</div></div>')
+                f'{figure_html(i, a)}{related(i, a)}</div></div>')
     areas = "".join(area(i, a) for i, a in enumerate(loc["research"], 1))
 
     notes = loc.get("featured_notes") or site["featured"].get("notes", {})

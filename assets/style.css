@@ -87,3 +87,26 @@ aside .copy{font-size:12px;color:var(--mute)}
 .related .t{display:block;font-size:14px;font-weight:700;line-height:1.6}
 .related .t a{color:var(--ink)}
 .related .v{display:block;font-size:13px;line-height:1.6;color:var(--mute)}
+/* 研究の柱に添える図（content/figure-*.html を組み立て時に差し込む） */
+.fork{margin:20px 0 0;font-size:13px;line-height:1.6}
+.fork .root{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;padding-bottom:20px}
+.fork .root b{font-size:15px;letter-spacing:.04em}
+.fork .eg{font-size:12px;color:var(--mute)}
+.fork .root::after{content:"";position:absolute;left:50%;bottom:0;height:14px;border-left:1px solid var(--navy)}
+.fork .branches{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:12px 20px}
+.fork .branches::before{content:"";position:absolute;top:0;left:calc(25% - 5px);right:calc(25% - 5px);border-top:1px solid var(--navy)}
+.fork .branch{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;padding-top:20px}
+.fork .branch::before{content:"";position:absolute;top:0;left:50%;height:14px;border-left:1px solid var(--navy)}
+.fork .via{font-size:12px;color:var(--mute);text-align:center}
+.fork .tag{display:inline-block;margin-left:8px;padding:0 9px;border:1px solid var(--navy);border-radius:999px;color:var(--navy);font-weight:700}
+.fork .leaf{flex:1;width:100%;padding:12px 14px;border:1px solid var(--pale);border-radius:4px}
+.fork .leaf b{font-size:14px}
+.fork .sub{margin-left:8px;font-size:12px;color:var(--mute)}
+.fork dl{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;margin:8px 0 0}
+.fork dt{color:var(--mute)}
+.fork dd{margin:0}
+.fork .leaf p{margin:8px 0 0;font-size:13px;line-height:1.6}
+.fork .leaf p.or{margin-top:2px;font-size:12px;color:var(--mute)}
+.fork .leaf p.or + p{margin-top:2px}
+.fork figcaption{margin-top:10px;font-size:12px;color:var(--mute)}
+@media (max-width:560px){.fork .branches{grid-template-columns:1fr}.fork .branches::before,.fork .root::after{display:none}.fork .root{padding-bottom:6px}}
