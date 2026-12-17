@@ -54,6 +54,7 @@ BOOK_ROLES = {"sole_author": "単著", "joint_author": "共著", "editor": "編�
 PROJECT_ROLES = {"principal_investigator": "研究代表者", "coinvestigator": "研究分担者"}
 
 LANG = "ja"  # 組み立て中の言語。build_site() が切り替える
+BASE = ""  # 正規URLの起点。build_site() が site.json の site_url から設定する
 
 TEXT = {
     "ja": {
@@ -379,7 +380,9 @@ def css_version():
 
 
 def page(title, body, aside, description, filename):
-    ja_url, en_url = f"{root()}{filename}", f"{root()}en/{filename}"
+    name = "" if filename == "index.html" else filename
+    ja_url, en_url = f"{BASE}/{name}", f"{BASE}/en/{name}"
+    canonical = ja_url if LANG == "ja" else en_url
     return f"""<!doctype html>
 <html lang="{LANG}">
 <head>
@@ -387,8 +390,9 @@ def page(title, body, aside, description, filename):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
-<link rel="alternate" hreflang="ja" href="{ja_url}">
-<link rel="alternate" hreflang="en" href="{en_url}">
+<link rel="canonical" href="{esc(canonical)}">
+<link rel="alternate" hreflang="ja" href="{esc(ja_url)}">
+<link rel="alternate" hreflang="en" href="{esc(en_url)}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{esc(FONTS)}">
@@ -689,7 +693,8 @@ def main():
     (OUT / "assets").mkdir(parents=True)
     for src in (ROOT / "assets").iterdir():
         shutil.copy2(src, OUT / "assets" / src.name)
-    global LANG
+    global LANG, BASE
+    BASE = site["site_url"].rstrip("/")
     for lang, folder in (("ja", OUT), ("en", OUT / "en")):
         LANG = lang
         folder.mkdir(exist_ok=True)
